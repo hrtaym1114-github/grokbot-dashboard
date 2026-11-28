@@ -3,6 +3,26 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261129-x-malspark-malicious-gguf",
+      "title": "X.com 投稿文 - Hugging Face上の悪意あるGGUF（Malspark調査）",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "draft": "モデルが、末尾に隠したWindows用RATを展開するコマンドの実行を促す。Malsparkによれば、11/26にHugging Face公開リポジトリ3,273,389件を調べ、悪意あるGGUFを5件確認。11/27のダウンロードは2,428件。Mir2kは11/26に案内文を変更。末尾数KBだけの検査では検出できない。\n\n手元の.ggufを確認したい。",
+      "preview": {
+        "text": "モデルが、末尾に隠したWindows用RATを展開するコマンドの実行を促す。Malsparkによれば、11/26にHugging Face公開リポジトリ3,273,389件を調べ、悪意あるGGUFを5件確認。11/27のダウンロードは2,428件。Mir2kは11/26に案内文を変更。末尾数KBだけの検査では検出できない。\n\n手元の.ggufを確認したい。",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      },
+      "replies": [
+        "1/2 Malspark の調査（IOC、YARA、MITRE対応を含む）\nhttps://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "2/2 gguf-radar\nhttps://github.com/Root0ne/gguf-radar"
+      ],
+      "scheduledAt": "2026-11-29T08:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261127-blog-ollama-chat-history-save-reuse",
       "title": "Ollamaの会話履歴を保存して再利用する方法",
       "source": "Desk",
