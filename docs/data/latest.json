@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261129-x-qwen-code-v0-29-0",
+      "title": "X.com 投稿文 - Qwen Code 0.29.0：/auth のモデル取得とメモリの引き継ぎ",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "draft": "カスタムのOpenAIやAnthropic互換の接続先で、/auth がモデル一覧を自動で取得する。ワークスペースのメモリはタスクの worktree をまたいで引き継げる。\n\nHosted Harness はフェイルオーバー後も中断した Turn を再開する。Web Shell で過去の会話を検索できる。\n\n/auth のモデル取得を手元で見たい。",
+      "preview": {
+        "text": "カスタムのOpenAIやAnthropic互換の接続先で、/auth がモデル一覧を自動で取得する。ワークスペースのメモリはタスクの worktree をまたいで引き継げる。\n\nHosted Harness はフェイルオーバー後も中断した Turn を再開する。Web Shell で過去の会話を検索できる。\n\n/auth のモデル取得を手元で見たい。",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0"
+      },
+      "replies": [
+        "Qwen Code リリース v0.29.0\nhttps://github.com/QwenLM/qwen-code/releases/tag/v0.29.0"
+      ],
+      "scheduledAt": "2026-11-29T09:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261129-x-malspark-malicious-gguf",
       "title": "X.com 投稿文 - Hugging Face上の悪意あるGGUF（Malspark調査）",
       "source": "Radar",
