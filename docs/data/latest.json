@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261201-x-copilot-jetbrains",
+      "title": "X.com 投稿文 - GitHub Copilot for JetBrains：組み込みMCPがGA、Foundry/Azure OpenAI",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "draft": "組み込みのJetBrains MCP連携が、IDE 2026.1以降でGAになった。エージェントでMicrosoft FoundryとAzure OpenAIのモデルを選べ、thinking effortも指定できる。\n\nCopilotアプリのセッションをIntelliJで再開できる。2025.2はサポート終了で、2025.3以降が必要。\n\n手元の版が2025.3以降か見たい。",
+      "preview": {
+        "text": "組み込みのJetBrains MCP連携が、IDE 2026.1以降でGAになった。エージェントでMicrosoft FoundryとAzure OpenAIのモデルを選べ、thinking effortも指定できる。\n\nCopilotアプリのセッションをIntelliJで再開できる。2025.2はサポート終了で、2025.3以降が必要。\n\n手元の版が2025.3以降か見たい。",
+        "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
+      },
+      "replies": [
+        "GitHub Changelog（Copilot for JetBrains）\nhttps://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
+      ],
+      "scheduledAt": "2026-12-01T09:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261201-x-react2keys",
       "title": "X.com 投稿文 - React2Keys：パッチ未適用のNext jsから認証情報5万件超",
       "source": "Radar",
