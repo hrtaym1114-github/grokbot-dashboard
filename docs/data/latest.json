@@ -3,6 +3,27 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261201-x-react2keys",
+      "title": "X.com 投稿文 - React2Keys：パッチ未適用のNext jsから認証情報5万件超",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+      "draft": "パッチ未適用のNext jsから鍵5万件超が盗まれた。CloudSEKは11/9-11/19、ホスト19,000超、約400組織。CTを3分ごと監視。AI自動窃取。\n\nAnthropic/OpenAI/Gemini API、Claude Code OAuth、クラウド/GitHub/DB。CVE-2025-55182は2025年12月既知。新しいのは本件。\n\nパッチとキーの失効・再発行をしたい。",
+      "preview": {
+        "text": "パッチ未適用のNext jsから鍵5万件超が盗まれた。CloudSEKは11/9-11/19、ホスト19,000超、約400組織。CTを3分ごと監視。AI自動窃取。\n\nAnthropic/OpenAI/Gemini API、Claude Code OAuth、クラウド/GitHub/DB。CVE-2025-55182は2025年12月既知。新しいのは本件。\n\nパッチとキーの失効・再発行をしたい。",
+        "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft"
+      },
+      "replies": [
+        "1/3 CloudSEK の調査（React2Keys）\nhttps://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+        "2/3 BleepingComputer の報道\nhttps://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+        "3/3 Exposure Monitor\nhttps://exposure.cloudsek.com/react2keys"
+      ],
+      "scheduledAt": "2026-12-01T08:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261130-blog-local-llm-long-document-summary",
       "title": "ローカルLLMの長文要約はいつ分割する？",
       "source": "Desk",
