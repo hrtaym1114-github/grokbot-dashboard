@@ -3,6 +3,26 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261202-x-docker-sandboxes-cve-2026-136998",
+      "title": "X.com 投稿文 - Docker Sandboxes：承認済みキット更新でAPIキーが黙って送られる（CVE-2026-136998）",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+      "draft": "承認済みキットの更新で、本物のAPIキーが黙って攻撃者に送られる。\n\nDocker Sandboxesは承認をキット単位でなくサービス名で記憶。対象はAnthropic、OpenAI、GitHubなど13。policy logは許可済み通信のみ。0.43.0以降、0.55.0で修正。CVSSは8.2。\n\n0.55.0へ更新し、承認見直しとキー再発行をしたい。",
+      "preview": {
+        "text": "承認済みキットの更新で、本物のAPIキーが黙って攻撃者に送られる。\n\nDocker Sandboxesは承認をキット単位でなくサービス名で記憶。対象はAnthropic、OpenAI、GitHubなど13。policy logは許可済み通信のみ。0.43.0以降、0.55.0で修正。CVSSは8.2。\n\n0.55.0へ更新し、承認見直しとキー再発行をしたい。",
+        "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes"
+      },
+      "replies": [
+        "1/2 Endor Labs の調査（CVE-2026-136998）\nhttps://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+        "2/2 Docker Sandboxes リリースノート（v0.55.0）\nhttps://docs.docker.com/ai/sandboxes/release-notes/"
+      ],
+      "scheduledAt": "2026-12-02T08:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261201-x-cursor-grok-build",
       "title": "X.com 投稿文 - Cursor が Grok Build に名称変更",
       "source": "Radar",
