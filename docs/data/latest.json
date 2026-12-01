@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261202-x-amazon-ergo",
+      "title": "X.com 投稿文 - Amazon Ergo：商用可能なオープンウェイトの1.1Tを手元に置ける",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "draft": "商用可能なオープンウェイトの1.1Tを、コーディング用に手元へ置ける。\n\nAmazon ErgoはMoEで総1.1T、動作はトークンあたり55B。コンテキスト1M、最大出力128K。入力1ドル、出力3ドル（100万トークン）。Open-Weights Licenseで商用、ファインチューニング、再配布可（AUP内）。\n\n手元で動くか見たい。",
+      "preview": {
+        "text": "商用可能なオープンウェイトの1.1Tを、コーディング用に手元へ置ける。\n\nAmazon ErgoはMoEで総1.1T、動作はトークンあたり55B。コンテキスト1M、最大出力128K。入力1ドル、出力3ドル（100万トークン）。Open-Weights Licenseで商用、ファインチューニング、再配布可（AUP内）。\n\n手元で動くか見たい。",
+        "url": "https://www.aboutamazon.com/amazon-ergo"
+      },
+      "replies": [
+        "Amazon Ergo の発表\nhttps://www.aboutamazon.com/amazon-ergo"
+      ],
+      "scheduledAt": "2026-12-02T09:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261202-x-docker-sandboxes-cve-2026-136998",
       "title": "X.com 投稿文 - Docker Sandboxes：承認済みキット更新でAPIキーが黙って送られる（CVE-2026-136998）",
       "source": "Radar",
