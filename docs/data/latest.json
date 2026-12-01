@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261201-x-claude-code-v2-1-333",
+      "title": "X.com 投稿文 - Claude Code 2.1.333：/code-review が REVIEW md に従う",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "draft": "ローカルの /code-review が、既定ブランチ直下の REVIEW md のレビュー方針に従うようになった。\n\nワークフロー内のエージェントを1つだけ止め、ほかは続けられる。上限に達した429には spend_limit_reached が付く。\n\nClaude Code が 2.1.333 かを確認する。",
+      "preview": {
+        "text": "ローカルの /code-review が、既定ブランチ直下の REVIEW md のレビュー方針に従うようになった。\n\nワークフロー内のエージェントを1つだけ止め、ほかは続けられる。上限に達した429には spend_limit_reached が付く。\n\nClaude Code が 2.1.333 かを確認する。",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+      },
+      "replies": [
+        "Claude Code リリース v2.1.333\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+      ],
+      "scheduledAt": "2026-12-01T12:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261201-x-copilot-jetbrains",
       "title": "X.com 投稿文 - GitHub Copilot for JetBrains：組み込みMCPがGA、Foundry/Azure OpenAI",
       "source": "Radar",
