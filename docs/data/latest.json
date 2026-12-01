@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261201-x-cursor-grok-build",
+      "title": "X.com 投稿文 - Cursor が Grok Build に名称変更",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "draft": "Cursorのデスクトップは Grok Build に名前が変わる。IDEやエージェントのセッション、他社モデルはそのまま使える。\n\n対になる端末版は Grok Build TUI。Agents Window は全面的に書き直され、公開ベータで出ている。\n\n手元のセッションが残るか見たい。",
+      "preview": {
+        "text": "Cursorのデスクトップは Grok Build に名前が変わる。IDEやエージェントのセッション、他社モデルはそのまま使える。\n\n対になる端末版は Grok Build TUI。Agents Window は全面的に書き直され、公開ベータで出ている。\n\n手元のセッションが残るか見たい。",
+        "url": "https://grok.com/news/cursor-is-now-grok-build"
+      },
+      "replies": [
+        "Grok 公式ニュース（Cursor is now Grok Build）\nhttps://grok.com/news/cursor-is-now-grok-build"
+      ],
+      "scheduledAt": "2026-12-01T13:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261201-x-claude-code-v2-1-333",
       "title": "X.com 投稿文 - Claude Code 2.1.333：/code-review が REVIEW md に従う",
       "source": "Radar",
