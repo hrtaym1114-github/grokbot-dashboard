@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261203-x-perplexity-ai-attacker",
+      "title": "X.com 投稿文 - Perplexity：URL取得のSSRFでクラウド認証情報を狙われた件",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "draft": "URL取得から、クラウド認証情報を狙われる。\n\nPerplexityによると、約2週間、URL取得のSSRFでBedrock認証を探された。11/2は13分で約48,000件。アカウント40超、プロキシ約290。Computerが検知、URL検証と認可で全遮断、漏えいなし。Cairnと他2社侵入が分かり通知した。\n\nSSRF対策と権限を見直したい。",
+      "preview": {
+        "text": "URL取得から、クラウド認証情報を狙われる。\n\nPerplexityによると、約2週間、URL取得のSSRFでBedrock認証を探された。11/2は13分で約48,000件。アカウント40超、プロキシ約290。Computerが検知、URL検証と認可で全遮断、漏えいなし。Cairnと他2社侵入が分かり通知した。\n\nSSRF対策と権限を見直したい。",
+        "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+      },
+      "replies": [
+        "Perplexity 公式ブログ\nhttps://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+      ],
+      "scheduledAt": "2026-12-03T08:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261202-x-search-console-ai-clicks",
       "title": "X.com 投稿文 - Search Console：生成AIレポートにクリック数と平均CTR",
       "source": "Radar",
