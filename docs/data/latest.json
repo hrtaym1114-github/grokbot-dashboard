@@ -3,6 +3,26 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261202-x-search-console-ai-clicks",
+      "title": "X.com 投稿文 - Search Console：生成AIレポートにクリック数と平均CTR",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "draft": "AI Overviewsからのクリックを、自分で確かめられる。\n\nSearch Consoleの生成AIレポートに、表示回数に加えクリック数と平均CTRが付いた。対象はAI Overviews・AIモードを含む検索とDiscover、YouTube、Instagram、TikTok、X。クエリグループと表示シェアは一部から順次。\n\n自分のブログで見てみたい。",
+      "preview": {
+        "text": "AI Overviewsからのクリックを、自分で確かめられる。\n\nSearch Consoleの生成AIレポートに、表示回数に加えクリック数と平均CTRが付いた。対象はAI Overviews・AIモードを含む検索とDiscover、YouTube、Instagram、TikTok、X。クエリグループと表示シェアは一部から順次。\n\n自分のブログで見てみたい。",
+        "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+      },
+      "replies": [
+        "1/2 Google Search Central 公式ブログ\nhttps://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+        "2/2 ITmedia の報道\nhttps://www.itmedia.co.jp/news/article/2612/02/2000003635/"
+      ],
+      "scheduledAt": "2026-12-02T16:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261202-blog-ollama-ps-processor",
       "title": "Ollama psのPROCESSOR欄は何を示す？",
       "source": "Desk",
