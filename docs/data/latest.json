@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261203-x-claude-code-v2-1-335",
+      "title": "X.com 投稿文 - Claude Code 2.1.335：ターミナルからリモートMCPをウェブ版コネクタに足せる",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "draft": "ターミナルから、リモートMCPをClaudeのウェブ版のコネクタとして足せる。\n\n有料プランなら claude mcp add --web。Interruptフックは、止めたのが人・別セッション・システムかを示す。/claude-api harness-audit は古いハーネスを見つけ、修正diffを出す。\n\nClaude Code が 2.1.335 かを確認する。",
+      "preview": {
+        "text": "ターミナルから、リモートMCPをClaudeのウェブ版のコネクタとして足せる。\n\n有料プランなら claude mcp add --web。Interruptフックは、止めたのが人・別セッション・システムかを示す。/claude-api harness-audit は古いハーネスを見つけ、修正diffを出す。\n\nClaude Code が 2.1.335 かを確認する。",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+      },
+      "replies": [
+        "Claude Code リリース v2.1.335\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+      ],
+      "scheduledAt": "2026-12-03T12:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261203-x-perplexity-ai-attacker",
       "title": "X.com 投稿文 - Perplexity：URL取得のSSRFでクラウド認証情報を狙われた件",
       "source": "Radar",
