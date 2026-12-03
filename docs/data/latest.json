@@ -3,6 +3,26 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261204-x-copilot-releak",
+      "title": "X.com 投稿文 - Microsoft 365 Copilot：未読メールからのゼロクリック漏えい ReLeak（修正済み）",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+      "draft": "未読メールが届いただけで、普通の依頼に答えるCopilotから漏えいが始まり得る。\n\nCatoによると、ReLeakは3経路。画像URL、共有ファイルのリンク、コード実行から外へ出る。報告済みで9/17、11/11、11/15に修正。影響した顧客は未把握だという。\n\nCopilotの権限やメール取り込み設定を確認したい。",
+      "preview": {
+        "text": "未読メールが届いただけで、普通の依頼に答えるCopilotから漏えいが始まり得る。\n\nCatoによると、ReLeakは3経路。画像URL、共有ファイルのリンク、コード実行から外へ出る。報告済みで9/17、11/11、11/15に修正。影響した顧客は未把握だという。\n\nCopilotの権限やメール取り込み設定を確認したい。",
+        "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/"
+      },
+      "replies": [
+        "1/2 Cato AI Labs の調査（ReLeak）\nhttps://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+        "2/2 BleepingComputer の報道\nhttps://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+      ],
+      "scheduledAt": "2026-12-04T08:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261203-x-claude-code-v2-1-335",
       "title": "X.com 投稿文 - Claude Code 2.1.335：ターミナルからリモートMCPをウェブ版コネクタに足せる",
       "source": "Radar",
