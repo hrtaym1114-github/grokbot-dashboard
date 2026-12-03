@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261204-x-claude-code-v2-1-336",
+      "title": "X.com 投稿文 - Claude Code 2.1.336：無人・長時間ジョブの待ち上限を変えられる",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "draft": "無人や長時間のジョブで、待ちの上限を変えられる。\n\nBASH_DEFAULT_BACKGROUND_TIMEOUT_MSはクラウドとAgent SDK向け。無人リトライはCLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MSで上限待ちを打ち切れる。数千行編集と最大10分停止も直った。\n\nClaude Codeが 2.1.336 かを確認する。",
+      "preview": {
+        "text": "無人や長時間のジョブで、待ちの上限を変えられる。\n\nBASH_DEFAULT_BACKGROUND_TIMEOUT_MSはクラウドとAgent SDK向け。無人リトライはCLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MSで上限待ちを打ち切れる。数千行編集と最大10分停止も直った。\n\nClaude Codeが 2.1.336 かを確認する。",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
+      },
+      "replies": [
+        "Claude Code リリース v2.1.336\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.336"
+      ],
+      "scheduledAt": "2026-12-04T09:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261204-x-copilot-releak",
       "title": "X.com 投稿文 - Microsoft 365 Copilot：未読メールからのゼロクリック漏えい ReLeak（修正済み）",
       "source": "Radar",
