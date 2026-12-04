@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261204-x-codex-0-174-0",
+      "title": "X.com 投稿文 - Codex 0.174.0：CLIからCloudチャットの開始と再開が行き来できる",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "draft": "手元のCLIから、Cloudのチャットを始めて再開まで行き来できるようになった。\n\nOpenAIによると、codex --cloud で新規開始、codex resume --cloud で再開。--env で選んだ環境はプロジェクトごとに記憶される。ローカルとCloudのタスクは一覧でまとめて見られる。\n\nCodexが 0.174.0 かを確認する。",
+      "preview": {
+        "text": "手元のCLIから、Cloudのチャットを始めて再開まで行き来できるようになった。\n\nOpenAIによると、codex --cloud で新規開始、codex resume --cloud で再開。--env で選んだ環境はプロジェクトごとに記憶される。ローカルとCloudのタスクは一覧でまとめて見られる。\n\nCodexが 0.174.0 かを確認する。",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+      },
+      "replies": [
+        "Codex リリース 0.174.0\nhttps://github.com/openai/codex/releases/tag/rust-v0.174.0"
+      ],
+      "scheduledAt": "2026-12-04T12:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261204-blog-gguf-safetensors-difference",
       "title": "GGUFとSafetensorsの違いと選び方",
       "source": "Desk",
