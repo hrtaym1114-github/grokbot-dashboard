@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261205-x-llama-cpp-v1-1-1",
+      "title": "X.com 投稿文 - llama-server：内蔵shellツールをバックグラウンドで走らせられる（v1.1.1）",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+      "draft": "llama-serverで、内蔵shellツールをバックグラウンドで走らせられる。\n\nリリースノートによると、タスクは /tools/tasks で扱え、GET /tools にmcp_serverが載る。Ergo 1.1T MoEやMiniCPM5 MoEにも対応。関数名の変更あり、組み込みは要確認。\n\nllama-serverを更新して、/tools の中身を見てみる。",
+      "preview": {
+        "text": "llama-serverで、内蔵shellツールをバックグラウンドで走らせられる。\n\nリリースノートによると、タスクは /tools/tasks で扱え、GET /tools にmcp_serverが載る。Ergo 1.1T MoEやMiniCPM5 MoEにも対応。関数名の変更あり、組み込みは要確認。\n\nllama-serverを更新して、/tools の中身を見てみる。",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
+      },
+      "replies": [
+        "llama.cpp リリース v1.1.1\nhttps://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
+      ],
+      "scheduledAt": "2026-12-05T08:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261204-x-ollama-qwen4-35b-a3b",
       "title": "X.com 投稿文 - Ollama v0.40.21：Qwen4-35B-A3Bが使えるようになった",
       "source": "Radar",
