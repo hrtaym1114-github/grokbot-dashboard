@@ -3,6 +3,26 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261204-x-ollama-qwen4-35b-a3b",
+      "title": "X.com 投稿文 - Ollama v0.40.21：Qwen4-35B-A3Bが使えるようになった",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "draft": "Ollamaを更新すれば、Qwen4-35B-A3B（MoE、アクティブ3B）が使えるようになった。\n\nOllamaのリリースノートによると、Alibabaの新モデルが対応。実行は ollama run qwen4:35b-a3b。ライブラリによると、既定の配布は約36GB、コンテキストは最大1Mトークン。\n\nOllamaが 0.40.21 かを確認する。",
+      "preview": {
+        "text": "Ollamaを更新すれば、Qwen4-35B-A3B（MoE、アクティブ3B）が使えるようになった。\n\nOllamaのリリースノートによると、Alibabaの新モデルが対応。実行は ollama run qwen4:35b-a3b。ライブラリによると、既定の配布は約36GB、コンテキストは最大1Mトークン。\n\nOllamaが 0.40.21 かを確認する。",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21"
+      },
+      "replies": [
+        "1/2 Ollama リリース v0.40.21\nhttps://github.com/ollama/ollama/releases/tag/v0.40.21",
+        "2/2 Ollama ライブラリ qwen4:35b-a3b\nhttps://ollama.com/library/qwen4:35b-a3b"
+      ],
+      "scheduledAt": "2026-12-04T16:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261204-x-codex-0-174-0",
       "title": "X.com 投稿文 - Codex 0.174.0：CLIからCloudチャットの開始と再開が行き来できる",
       "source": "Radar",
