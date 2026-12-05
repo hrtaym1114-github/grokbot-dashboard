@@ -3,6 +3,26 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261205-x-perplexity-pipedream-connector",
+      "title": "X.com 投稿文 - Perplexity：Pipedreamコネクタ停止、静的APIキーのローテーション",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "draft": "PerplexityのPipedreamコネクタに静的APIキーを使う人は、すぐローテーションを。\n\nPerplexityによると、Pipedream上の静的APIキーから不正な動きを検知し、コネクタを停止中。Perplexity側のデータと認証情報は漏えいしておらず、OAuthトークンへの影響も今はないという。\n\n自分のキーも確認する。",
+      "preview": {
+        "text": "PerplexityのPipedreamコネクタに静的APIキーを使う人は、すぐローテーションを。\n\nPerplexityによると、Pipedream上の静的APIキーから不正な動きを検知し、コネクタを停止中。Perplexity側のデータと認証情報は漏えいしておらず、OAuthトークンへの影響も今はないという。\n\n自分のキーも確認する。",
+        "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
+      },
+      "replies": [
+        "1/2 Perplexity ステータス（コネクタ停止）\nhttps://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+        "2/2 Pipedream ステータス\nhttps://status.pipedream.com/incidents/b0z0nrj3gdk9"
+      ],
+      "scheduledAt": "2026-12-05T16:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261205-x-opencode-v2-4-5",
       "title": "X.com 投稿文 - OpenCode v2.4.5：MCPサーバーが落ちてもツール一覧が残る",
       "source": "Radar",
