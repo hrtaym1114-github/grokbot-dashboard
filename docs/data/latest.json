@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261205-x-opencode-v2-4-5",
+      "title": "X.com 投稿文 - OpenCode v2.4.5：MCPサーバーが落ちてもツール一覧が残る",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+      "draft": "OpenCodeで、MCPサーバーが落ちてもツール一覧が消えなくなった。\n\nリリースノートによると、落ちたサーバーは次の呼び出しで再接続し、新規セッションは遅いサーバーを待たず保存済みの一覧から始まる。mcp_resilienceフラグは廃止され標準に。\n\nOpenCodeを更新して、MCPを落として挙動を見てみる。",
+      "preview": {
+        "text": "OpenCodeで、MCPサーバーが落ちてもツール一覧が消えなくなった。\n\nリリースノートによると、落ちたサーバーは次の呼び出しで再接続し、新規セッションは遅いサーバーを待たず保存済みの一覧から始まる。mcp_resilienceフラグは廃止され標準に。\n\nOpenCodeを更新して、MCPを落として挙動を見てみる。",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5"
+      },
+      "replies": [
+        "OpenCode リリース v2.4.5\nhttps://github.com/anomalyco/opencode/releases/tag/v2.4.5"
+      ],
+      "scheduledAt": "2026-12-05T12:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261205-x-llama-cpp-v1-1-1",
       "title": "X.com 投稿文 - llama-server：内蔵shellツールをバックグラウンドで走らせられる（v1.1.1）",
       "source": "Radar",
