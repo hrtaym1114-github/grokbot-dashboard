@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261207-x-qwen-code-v0-29-5",
+      "title": "X.com 投稿文 - Qwen Code v0.29.5：Hosted Agentで制限付きシェルを有効にできる",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "draft": "Hosted Agentのセッションで、シェルをネットなし・読み取り専用で走らせられる。\n\nリリースノートによると、制限付きShellプロファイルを自分で有効にでき、専用の一時領域も使う。MCPの信頼設定はサーバーごとに宣言でき、判断できないときは拒否する。\n\n制限付きシェルを有効にして、動きを見る。",
+      "preview": {
+        "text": "Hosted Agentのセッションで、シェルをネットなし・読み取り専用で走らせられる。\n\nリリースノートによると、制限付きShellプロファイルを自分で有効にでき、専用の一時領域も使う。MCPの信頼設定はサーバーごとに宣言でき、判断できないときは拒否する。\n\n制限付きシェルを有効にして、動きを見る。",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5"
+      },
+      "replies": [
+        "Qwen Code リリース v0.29.5\nhttps://github.com/QwenLM/qwen-code/releases/tag/v0.29.5"
+      ],
+      "scheduledAt": "2026-12-07T09:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261205-x-perplexity-pipedream-connector",
       "title": "X.com 投稿文 - Perplexity：Pipedreamコネクタ停止、静的APIキーのローテーション",
       "source": "Radar",
