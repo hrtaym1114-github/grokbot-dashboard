@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261208-x-claude-code-v2-1-339",
+      "title": "X.com 投稿文 - Claude Code 2.1.339：Bedrock・Vertex・Foundryの/modelにHaiku 5.5",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "draft": "BedrockやVertex、FoundryでClaude Codeを使うなら、/modelでHaiku 5.5を選べる。\n\nリリースノートによると、別のアカウントや組織で会話が続くと確認が出る（終了・ログインし直し・コピーで続ける）。Code ModeにRemote Control、/background、/forkが追加。\n\nClaude Codeが 2.1.339 かを確認する。",
+      "preview": {
+        "text": "BedrockやVertex、FoundryでClaude Codeを使うなら、/modelでHaiku 5.5を選べる。\n\nリリースノートによると、別のアカウントや組織で会話が続くと確認が出る（終了・ログインし直し・コピーで続ける）。Code ModeにRemote Control、/background、/forkが追加。\n\nClaude Codeが 2.1.339 かを確認する。",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+      },
+      "replies": [
+        "Claude Code リリース v2.1.339\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+      ],
+      "scheduledAt": "2026-12-08T09:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261207-x-qwen-code-v0-29-5",
       "title": "X.com 投稿文 - Qwen Code v0.29.5：Hosted Agentで制限付きシェルを有効にできる",
       "source": "Radar",
