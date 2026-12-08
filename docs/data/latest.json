@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261208-x-interoperable-context-letter",
+      "title": "X.com 投稿文 - 公開書簡 Interoperable Context：スキルや指示を別のエージェントでも使えるように",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://interoperable-context.org/letter",
+      "draft": "1回作ったスキルや指示を、別のエージェントでもそのまま使えるようにする動きが出た。\n\n公開書簡によると、OpenAI、Microsoft、NVIDIA、Notionがスキルや指示の共有を呼びかけた。土台はMCPやAGENTSファイル、Agent Skills。会話履歴やメモリは各社に残す前提。\n\n手元のスキルが他で動くか見てみる。",
+      "preview": {
+        "text": "1回作ったスキルや指示を、別のエージェントでもそのまま使えるようにする動きが出た。\n\n公開書簡によると、OpenAI、Microsoft、NVIDIA、Notionがスキルや指示の共有を呼びかけた。土台はMCPやAGENTSファイル、Agent Skills。会話履歴やメモリは各社に残す前提。\n\n手元のスキルが他で動くか見てみる。",
+        "url": "https://interoperable-context.org/letter"
+      },
+      "replies": [
+        "Interoperable Context 公開書簡\nhttps://interoperable-context.org/letter"
+      ],
+      "scheduledAt": "2026-12-08T13:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261208-x-nextcloud-mcp-server-cve-2026-62970",
       "title": "X.com 投稿文 - Nextcloud MCP Server：パスワードなしで他人の権限を書き換えられる（CVE-2026-62970）",
       "source": "Radar",
