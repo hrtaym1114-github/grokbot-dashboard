@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261208-x-github-mops-stealer",
+      "title": "X.com 投稿文 - GitHubで配られるMops Stealer：Claude・Codex・Geminiの設定フォルダを丸ごと持ち出す",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://socket.dev/blog/github-mops-stealer",
+      "draft": "手元のClaude Code・Codex・Gemini CLIの設定フォルダが丸ごと盗まれる。\n\nSocketによると、GitHubの350超アカウント・3,500超リポジトリで偽ソフトを配布。おとりにComfyUIなどのローカルAIツールも。AIの認証情報も持ち出す。\n\n拾ったローカルAIツールの非公式バイナリを入れていないか見直す。",
+      "preview": {
+        "text": "手元のClaude Code・Codex・Gemini CLIの設定フォルダが丸ごと盗まれる。\n\nSocketによると、GitHubの350超アカウント・3,500超リポジトリで偽ソフトを配布。おとりにComfyUIなどのローカルAIツールも。AIの認証情報も持ち出す。\n\n拾ったローカルAIツールの非公式バイナリを入れていないか見直す。",
+        "url": "https://socket.dev/blog/github-mops-stealer"
+      },
+      "replies": [
+        "Socket Threat Research（GitHub Mops Stealer）\nhttps://socket.dev/blog/github-mops-stealer"
+      ],
+      "scheduledAt": "2026-12-08T17:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261208-x-interoperable-context-letter",
       "title": "X.com 投稿文 - 公開書簡 Interoperable Context：スキルや指示を別のエージェントでも使えるように",
       "source": "Radar",
