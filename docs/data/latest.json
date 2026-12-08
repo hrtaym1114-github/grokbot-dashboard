@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261209-x-google-search-nano-banana-3",
+      "title": "X.com 投稿文 - Google検索にNano Banana 3：段階的な画像編集と透明背景",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "draft": "Google検索で画像を作り、段階的に編集して、透明背景にもできる。\n\nGoogleのブログによると、画像モデルNano Banana 3がGoogle検索で世界向けに順次提供。検索欄の＋メニューやAIモードで画像を上げて編集できる。対象はサインインした18歳以上。\n\n手元の検索で画像編集を試してみる。",
+      "preview": {
+        "text": "Google検索で画像を作り、段階的に編集して、透明背景にもできる。\n\nGoogleのブログによると、画像モデルNano Banana 3がGoogle検索で世界向けに順次提供。検索欄の＋メニューやAIモードで画像を上げて編集できる。対象はサインインした18歳以上。\n\n手元の検索で画像編集を試してみる。",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+      },
+      "replies": [
+        "Google ブログ Nano Banana 3\nhttps://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+      ],
+      "scheduledAt": "2026-12-09T09:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261209-x-mobile-mcp-cve-2026-108391",
       "title": "X.com 投稿文 - mobile-mcp：SSEモードが認証なしでネットワークから届く（CVE-2026-108391）",
       "source": "Radar",
