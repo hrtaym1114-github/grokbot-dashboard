@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261208-x-nextcloud-mcp-server-cve-2026-62970",
+      "title": "X.com 投稿文 - Nextcloud MCP Server：パスワードなしで他人の権限を書き換えられる（CVE-2026-62970）",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
+      "draft": "パスワードなしで、他人の権限を書き換えられる。\n\nアドバイザリによると、Nextcloud MCP Serverのユーザー管理APIは、ユーザー名とパスのidの一致しか見ず、パスワードを確認しない。ユーザー名を知るだけで、他人のスコープを改ざんできる。対象は0.126.3以下。\n\npipで0.126.4に上げたか確認する。",
+      "preview": {
+        "text": "パスワードなしで、他人の権限を書き換えられる。\n\nアドバイザリによると、Nextcloud MCP Serverのユーザー管理APIは、ユーザー名とパスのidの一致しか見ず、パスワードを確認しない。ユーザー名を知るだけで、他人のスコープを改ざんできる。対象は0.126.3以下。\n\npipで0.126.4に上げたか確認する。",
+        "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6"
+      },
+      "replies": [
+        "GitHub Advisory GHSA-x88r-fhx7-52h6（CVE-2026-62970）\nhttps://github.com/advisories/GHSA-x88r-fhx7-52h6"
+      ],
+      "scheduledAt": "2026-12-08T12:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261208-x-cohere-transcribe-2",
       "title": "X.com 投稿文 - Cohere Transcribe 2：Apache 2.0のオープンウェイト音声認識、日本語対応",
       "source": "Radar",
