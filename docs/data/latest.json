@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261209-x-mobile-mcp-cve-2026-108391",
+      "title": "X.com 投稿文 - mobile-mcp：SSEモードが認証なしでネットワークから届く（CVE-2026-108391）",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw",
+      "draft": "同じネットワークの別の端末から、認証なしでmobile-mcpを操作され得る。\n\nアドバイザリによると、--portで起動するSSEモードは認証なしで全インターフェースに待ち受け、接続端末の画面取得やアプリ導入などができた。既定のstdioは対象外。対象は0.0.51未満。\n\nmobile-mcpが0.0.51以上か確認する。",
+      "preview": {
+        "text": "同じネットワークの別の端末から、認証なしでmobile-mcpを操作され得る。\n\nアドバイザリによると、--portで起動するSSEモードは認証なしで全インターフェースに待ち受け、接続端末の画面取得やアプリ導入などができた。既定のstdioは対象外。対象は0.0.51未満。\n\nmobile-mcpが0.0.51以上か確認する。",
+        "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw"
+      },
+      "replies": [
+        "GitHub Advisory GHSA-7fcv-4hr6-54fw（CVE-2026-108391）\nhttps://github.com/advisories/GHSA-7fcv-4hr6-54fw"
+      ],
+      "scheduledAt": "2026-12-09T08:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261208-x-github-mops-stealer",
       "title": "X.com 投稿文 - GitHubで配られるMops Stealer：Claude・Codex・Geminiの設定フォルダを丸ごと持ち出す",
       "source": "Radar",
