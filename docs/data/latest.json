@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261209-x-cloudflare-cli-cf-1-0",
+      "title": "X.com 投稿文 - Cloudflare CLI (cf) 1.0：一般提供、操作結果を構造化JSONで返す",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "draft": "手元のターミナルから、Cloudflareの操作結果を構造化JSONで受け取れる。\n\nCloudflareのchangelogによると、CLIのcf 1.0が一般提供。APIスキーマから作られた2,900以上のコマンドがあり、APIコマンドはJSONを標準出力へ、進捗は標準エラーへ出す。--dry-runにも対応する。\n\ncfが1.0かを確認する。",
+      "preview": {
+        "text": "手元のターミナルから、Cloudflareの操作結果を構造化JSONで受け取れる。\n\nCloudflareのchangelogによると、CLIのcf 1.0が一般提供。APIスキーマから作られた2,900以上のコマンドがあり、APIコマンドはJSONを標準出力へ、進捗は標準エラーへ出す。--dry-runにも対応する。\n\ncfが1.0かを確認する。",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
+      },
+      "replies": [
+        "Cloudflare changelog（cf 1.0 一般提供）\nhttps://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
+      ],
+      "scheduledAt": "2026-12-09T13:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261209-x-codex-0-175-0",
       "title": "X.com 投稿文 - Codex 0.175.0：スクリプトからCloudタスクを実行しJSONで受け取る",
       "source": "Radar",
