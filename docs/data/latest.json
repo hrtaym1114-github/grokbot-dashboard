@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261209-x-codex-0-175-0",
+      "title": "X.com 投稿文 - Codex 0.175.0：スクリプトからCloudタスクを実行しJSONで受け取る",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "draft": "スクリプトから、Cloudのタスクを実行して結果をJSONで受け取れる。\n\nOpenAIのリリースによると、Codex 0.175.0で codex exec --cloud が使える。既存のCloudスレッドを再開し、結果をJSONでストリーム出力する。旧 codex cloud と codex apply は削除された。\n\nCodexが 0.175.0 かを確認する。",
+      "preview": {
+        "text": "スクリプトから、Cloudのタスクを実行して結果をJSONで受け取れる。\n\nOpenAIのリリースによると、Codex 0.175.0で codex exec --cloud が使える。既存のCloudスレッドを再開し、結果をJSONでストリーム出力する。旧 codex cloud と codex apply は削除された。\n\nCodexが 0.175.0 かを確認する。",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0"
+      },
+      "replies": [
+        "Codex リリース 0.175.0\nhttps://github.com/openai/codex/releases/tag/rust-v0.175.0"
+      ],
+      "scheduledAt": "2026-12-09T12:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261209-x-google-search-nano-banana-3",
       "title": "X.com 投稿文 - Google検索にNano Banana 3：段階的な画像編集と透明背景",
       "source": "Radar",
