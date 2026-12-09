@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261210-x-claude-code-v2-1-341",
+      "title": "X.com 投稿文 - Claude Code v2.1.341：短命トークンが要るゲートウェイ向けにHTTPヘッダーを付けるコマンドを設定できる",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "draft": "短命トークンが要るゲートウェイなら、モデルへのリクエストにHTTPヘッダーを付けるコマンドを設定できる。\n\nリリースノートによると、Claude Code v2.1.341で customHeadersHelper が追加。\"defaultMode\": \"default\" でもautoモードで起動する不具合も修正。\n\nv2.1.341かを確認する。",
+      "preview": {
+        "text": "短命トークンが要るゲートウェイなら、モデルへのリクエストにHTTPヘッダーを付けるコマンドを設定できる。\n\nリリースノートによると、Claude Code v2.1.341で customHeadersHelper が追加。\"defaultMode\": \"default\" でもautoモードで起動する不具合も修正。\n\nv2.1.341かを確認する。",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+      },
+      "replies": [
+        "Claude Code リリース v2.1.341\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+      ],
+      "scheduledAt": "2026-12-10T08:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261209-x-opencode-v2-5-0",
       "title": "X.com 投稿文 - OpenCode v2.5.0：リモートMCPの接続をディレクトリ間で1本に共有",
       "source": "Radar",
