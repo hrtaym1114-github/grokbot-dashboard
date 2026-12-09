@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261210-x-clickfix-opencode-cookie-theft",
+      "title": "X.com 投稿文 - ClickFixでOpenCodeを悪用：偽CAPTCHAからCookie収集、定期タスクで永続化",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "draft": "偽CAPTCHAでPowerShellを貼らされると、正規のOpenCodeが攻撃者の指示でCookieを集めることがある。\n\nMicrosoftのブログによると、PDF Viewerを名乗る拡張とOpenCodeが入り、毎時の定期タスク PDFViewerMaintenance が入れ直す。指示はシステム情報とCookieの収集。\n\nそのタスクがないか確認する。",
+      "preview": {
+        "text": "偽CAPTCHAでPowerShellを貼らされると、正規のOpenCodeが攻撃者の指示でCookieを集めることがある。\n\nMicrosoftのブログによると、PDF Viewerを名乗る拡張とOpenCodeが入り、毎時の定期タスク PDFViewerMaintenance が入れ直す。指示はシステム情報とCookieの収集。\n\nそのタスクがないか確認する。",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+      },
+      "replies": [
+        "Microsoft Security Blog: ClickFix campaign targets crypto users with AI coding agent\nhttps://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+      ],
+      "scheduledAt": "2026-12-10T09:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261210-x-claude-code-v2-1-341",
       "title": "X.com 投稿文 - Claude Code v2.1.341：短命トークンが要るゲートウェイ向けにHTTPヘッダーを付けるコマンドを設定できる",
       "source": "Radar",
