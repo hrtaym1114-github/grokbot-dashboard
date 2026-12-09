@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261209-x-opencode-v2-5-0",
+      "title": "X.com 投稿文 - OpenCode v2.5.0：リモートMCPの接続をディレクトリ間で1本に共有",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+      "draft": "複数ディレクトリを開いても、リモートMCPへの接続は1本で済む。\n\nリリースノートによると、OpenCode v2.5.0では、ディレクトリごとに張っていた接続を共有する。多いと数百本になっていた。対象は2026-07-28プロトコルで同じ設定のもの。pool: false で従来に戻せる。\n\nv2.5.0かを確認する。",
+      "preview": {
+        "text": "複数ディレクトリを開いても、リモートMCPへの接続は1本で済む。\n\nリリースノートによると、OpenCode v2.5.0では、ディレクトリごとに張っていた接続を共有する。多いと数百本になっていた。対象は2026-07-28プロトコルで同じ設定のもの。pool: false で従来に戻せる。\n\nv2.5.0かを確認する。",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0"
+      },
+      "replies": [
+        "OpenCode リリース v2.5.0\nhttps://github.com/anomalyco/opencode/releases/tag/v2.5.0"
+      ],
+      "scheduledAt": "2026-12-09T16:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261209-x-cloudflare-cli-cf-1-0",
       "title": "X.com 投稿文 - Cloudflare CLI (cf) 1.0：一般提供、操作結果を構造化JSONで返す",
       "source": "Radar",
