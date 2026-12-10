@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261210-x-google-ai-ultra-coding-agents",
+      "title": "X.com 投稿文 - Google AI Ultraを他社製コーディングエージェントで：Gemini 4を別枠の月間枠で使えるパイロット",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "draft": "Google AI Ultra契約者なら、他社製エージェントでGemini 4を別枠の月間枠で使える。\n\nGoogleのブログによると、Amp、Vercelのfx、Hermes Agent、omp、OpenClaw、OpenCode、Piが対象のパイロットで、2027年1月9日まで。AntigravityやGeminiアプリ、AI Studioの上限はそのまま。\n\n対象か確認する。",
+      "preview": {
+        "text": "Google AI Ultra契約者なら、他社製エージェントでGemini 4を別枠の月間枠で使える。\n\nGoogleのブログによると、Amp、Vercelのfx、Hermes Agent、omp、OpenClaw、OpenCode、Piが対象のパイロットで、2027年1月9日まで。AntigravityやGeminiアプリ、AI Studioの上限はそのまま。\n\n対象か確認する。",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      },
+      "replies": [
+        "Google Blog: Try your Google AI Ultra plan in eligible coding agents\nhttps://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      ],
+      "scheduledAt": "2026-12-10T12:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261210-x-clickfix-opencode-cookie-theft",
       "title": "X.com 投稿文 - ClickFixでOpenCodeを悪用：偽CAPTCHAからCookie収集、定期タスクで永続化",
       "source": "Radar",
