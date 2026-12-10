@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261211-x-f5-ai-guardrails-ssrf",
+      "title": "X.com 投稿文 - F5 AI Guardrails / AI Red Team の SSRF と BIG-IP APM RCE が悪用中",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://my.f5.com/manage/s/article/K000163962",
+      "draft": "AIの入出力をF5で検査しているなら、管理画面の更新を確認したい。\n\nF5によると、AI Guardrails / Red TeamのWeb UIにSSRFがあり悪用を確認。成立は管理者権限かつ非デフォルト設定時に限る。BIG-IP APMのVDI構成でのRCE（CVSS 9.8）も悪用され、CISAの既知悪用リスト入り。\n\n自分の版を見ておく。",
+      "preview": {
+        "text": "AIの入出力をF5で検査しているなら、管理画面の更新を確認したい。\n\nF5によると、AI Guardrails / Red TeamのWeb UIにSSRFがあり悪用を確認。成立は管理者権限かつ非デフォルト設定時に限る。BIG-IP APMのVDI構成でのRCE（CVSS 9.8）も悪用され、CISAの既知悪用リスト入り。\n\n自分の版を見ておく。",
+        "url": "https://my.f5.com/manage/s/article/K000163962"
+      },
+      "replies": [
+        "F5: F5 AI Guardrails and Red Team Vulnerability（K000163962）\nhttps://my.f5.com/manage/s/article/K000163962"
+      ],
+      "scheduledAt": "2026-12-11T08:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261210-x-jpcert-aof-llm-key-abuse",
       "title": "X.com 投稿文 - JPCERT/CC：AIペンテストツール悪用の攻撃基盤、IP遮断でVPN/プロキシに切り替え、流出LLM APIキーで稼働と推測",
       "source": "Radar",
