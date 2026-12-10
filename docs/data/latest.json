@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261211-x-codex-0-176-0",
+      "title": "X.com 投稿文 - Codex 0.176.0：承認リクエストが既定でユーザーに直接届く",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+      "draft": "Codexを最新にすると、承認リクエストが既定で自分に直接届くようになる。\n\nリリースノートによると、0.176.0で変更。自動レビューは設定（approvals_reviewer）で引き続き選べる。ほかにアーカイブ済みチャットの検索と復元、複数画像の一括貼り付けが入った。\n\n手元の承認設定を確認する。",
+      "preview": {
+        "text": "Codexを最新にすると、承認リクエストが既定で自分に直接届くようになる。\n\nリリースノートによると、0.176.0で変更。自動レビューは設定（approvals_reviewer）で引き続き選べる。ほかにアーカイブ済みチャットの検索と復元、複数画像の一括貼り付けが入った。\n\n手元の承認設定を確認する。",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0"
+      },
+      "replies": [
+        "OpenAI Codex rust-v0.176.0 リリースノート\nhttps://github.com/openai/codex/releases/tag/rust-v0.176.0"
+      ],
+      "scheduledAt": "2026-12-11T09:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261211-x-f5-ai-guardrails-ssrf",
       "title": "X.com 投稿文 - F5 AI Guardrails / AI Red Team の SSRF と BIG-IP APM RCE が悪用中",
       "source": "Radar",
