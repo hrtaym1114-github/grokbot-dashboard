@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261212-x-claude-code-v2-1-346",
+      "title": "X.com 投稿文 - Claude Code v2.1.346：macOSサンドボックスのリポジトリ作成許可、監視のerror扱い変更",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "draft": "更新すると、macOSのサンドボックス内から、設定次第でgit cloneできるようになる。\n\nリリースノートによると、Claude Code 2.1.346で追加。プラグイン削除時のシークレット残存の警告や、失敗ターンを監視でerror扱いにする変更も入り、アラートの見直しが必要。\n\n設定と監視を確かめる。",
+      "preview": {
+        "text": "更新すると、macOSのサンドボックス内から、設定次第でgit cloneできるようになる。\n\nリリースノートによると、Claude Code 2.1.346で追加。プラグイン削除時のシークレット残存の警告や、失敗ターンを監視でerror扱いにする変更も入り、アラートの見直しが必要。\n\n設定と監視を確かめる。",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+      },
+      "replies": [
+        "Claude Code v2.1.346 リリースノート\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+      ],
+      "scheduledAt": "2026-12-12T09:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261212-x-gpt-6-3-astra",
       "title": "X.com 投稿文 - OpenAI GPT-6.3 Astra：ChatGPT / Codex と API で提供開始",
       "source": "Radar",
