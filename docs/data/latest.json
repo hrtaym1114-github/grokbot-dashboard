@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261211-x-cloudflare-security-audit-skill",
+      "title": "X.com 投稿文 - Cloudflare：オープンソースのセキュリティ監査スキル新版",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "draft": "手元のClaude CodeやCodexで、コードのセキュリティ監査を任せられる。\n\nCloudflareによると、新版のオープンソーススキルはコードを単位に分けてレビューし、指摘は別のエージェントがソースに戻って検証する。OpenCodeやoh-my-piにも対応し、MITライセンス。\n\n手元のリポジトリで試してみる。",
+      "preview": {
+        "text": "手元のClaude CodeやCodexで、コードのセキュリティ監査を任せられる。\n\nCloudflareによると、新版のオープンソーススキルはコードを単位に分けてレビューし、指摘は別のエージェントがソースに戻って検証する。OpenCodeやoh-my-piにも対応し、MITライセンス。\n\n手元のリポジトリで試してみる。",
+        "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+      },
+      "replies": [
+        "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed（Cloudflare Blog）\nhttps://blog.cloudflare.com/new-security-audit-skill/"
+      ],
+      "scheduledAt": "2026-12-11T16:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261211-x-claude-duet-ga",
       "title": "X.com 投稿文 - Claude Duet：研究プレビュー終了・待機リスト撤廃で一般提供",
       "source": "Radar",
