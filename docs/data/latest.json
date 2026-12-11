@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261212-x-gpt-6-3-astra",
+      "title": "X.com 投稿文 - OpenAI GPT-6.3 Astra：ChatGPT / Codex と API で提供開始",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "draft": "手元のChatGPTとCodexで、新しい「GPT-6.3 Astra」が順次使えるようになる。\n\nOpenAIによると、Plus・Pro・Businessは利用量が6.2比で3倍。APIは価格据え置き（入力8ドル・出力40ドル/100万トークン）で25%高速化。CodexとAPIに長時間自律で動くpersistent modeも入った。\n\n利用枠の増え方を見てみる。",
+      "preview": {
+        "text": "手元のChatGPTとCodexで、新しい「GPT-6.3 Astra」が順次使えるようになる。\n\nOpenAIによると、Plus・Pro・Businessは利用量が6.2比で3倍。APIは価格据え置き（入力8ドル・出力40ドル/100万トークン）で25%高速化。CodexとAPIに長時間自律で動くpersistent modeも入った。\n\n利用枠の増え方を見てみる。",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      "replies": [
+        "OpenAI: Introducing GPT-6.3 Astra\nhttps://openai.com/index/introducing-gpt-6-3-astra"
+      ],
+      "scheduledAt": "2026-12-12T08:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261211-x-cloudflare-security-audit-skill",
       "title": "X.com 投稿文 - Cloudflare：オープンソースのセキュリティ監査スキル新版",
       "source": "Radar",
