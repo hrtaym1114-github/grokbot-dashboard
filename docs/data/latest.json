@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261211-x-claude-duet-ga",
+      "title": "X.com 投稿文 - Claude Duet：研究プレビュー終了・待機リスト撤廃で一般提供",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "draft": "ClaudeのPro / Max / Ultra / Teamなら、待機リストなしでDuetを使えるようになった。\n\nAnthropicによると、研究プレビューを終えて全加入者に開放。iOS・Android・MacとWebで使え、作業分はClaudeやClaude Codeと同じ上限から差し引かれる。EEA・英国・スイスは対象外。\n\n上限の減り方を見ておく。",
+      "preview": {
+        "text": "ClaudeのPro / Max / Ultra / Teamなら、待機リストなしでDuetを使えるようになった。\n\nAnthropicによると、研究プレビューを終えて全加入者に開放。iOS・Android・MacとWebで使え、作業分はClaudeやClaude Codeと同じ上限から差し引かれる。EEA・英国・スイスは対象外。\n\n上限の減り方を見ておく。",
+        "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+      },
+      "replies": [
+        "Work has a new rhythm with Claude Duet（Claude by Anthropic）\nhttps://claude.com/resources/articles/claude-duet-waitlist-lifted"
+      ],
+      "scheduledAt": "2026-12-11T12:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261211-x-codex-0-176-0",
       "title": "X.com 投稿文 - Codex 0.176.0：承認リクエストが既定でユーザーに直接届く",
       "source": "Radar",
