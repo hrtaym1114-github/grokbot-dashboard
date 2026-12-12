@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261212-x-zotero-mcp-0-18-1-compromise",
+      "title": "X.com 投稿文 - Zotero MCP Server 0.18.1 に悪性コード混入（PyPI）",
+      "source": "Radar",
+      "channel": "X",
+      "status": "承認",
+      "url": "https://socket.dev/blog/zotero-mcp-compromise",
+      "draft": "文献管理のMCPを使っているなら、0.18.1が入っていないか確認したい。\n\nSocketによると、PyPIのZotero MCP Server 0.18.1に悪性コードが混入。メンテナのGitHubから本人の知らないうちに公開され、起動時にWindows・macOS向けマルウェアを取得する（解析では意図どおり動かず）。\n\n手元の版を見る。",
+      "preview": {
+        "text": "文献管理のMCPを使っているなら、0.18.1が入っていないか確認したい。\n\nSocketによると、PyPIのZotero MCP Server 0.18.1に悪性コードが混入。メンテナのGitHubから本人の知らないうちに公開され、起動時にWindows・macOS向けマルウェアを取得する（解析では意図どおり動かず）。\n\n手元の版を見る。",
+        "url": "https://socket.dev/blog/zotero-mcp-compromise"
+      },
+      "replies": [
+        "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware（Socket）\nhttps://socket.dev/blog/zotero-mcp-compromise"
+      ],
+      "scheduledAt": "2026-12-12T12:07+09:00",
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261212-x-claude-code-v2-1-346",
       "title": "X.com 投稿文 - Claude Code v2.1.346：macOSサンドボックスのリポジトリ作成許可、監視のerror扱い変更",
       "source": "Radar",
