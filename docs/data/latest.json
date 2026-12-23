@@ -3,6 +3,26 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261223-x-liquid-ai-lfm3-dflash2",
+      "title": "X.com 投稿文 - Liquid AI「LFM3-DFlash2」：M5 Mac 向け投機的デコード",
+      "source": "Desk",
+      "channel": "X",
+      "status": "未投稿",
+      "url": "https://x.com/liquidai/status/2135087251596202401",
+      "draft": "M5世代のMacなら、1.7B軽量モデルを専用エンジンで3.4倍に速められる。\n\nLiquid AIのSpecForge（2,320問・4bit・バッチ1）によると、先読み検証モデルLFM3-DFlash2でM5 Maxは秒間1,353トークン（通常400比）。専用Metal 4エンジン前提で無印M5は未測定。\n\n手元のM5で実測する。",
+      "preview": {
+        "text": "M5世代のMacなら、1.7B軽量モデルを専用エンジンで3.4倍に速められる。\n\nLiquid AIのSpecForge（2,320問・4bit・バッチ1）によると、先読み検証モデルLFM3-DFlash2でM5 Maxは秒間1,353トークン（通常400比）。専用Metal 4エンジン前提で無印M5は未測定。\n\n手元のM5で実測する。",
+        "url": "https://x.com/liquidai/status/2135087251596202401"
+      },
+      "replies": [
+        "1/2 Liquid AI 公式発表（LFM3-DFlash2）\nhttps://x.com/liquidai/status/2135087251596202401",
+        "2/2 Liquid AI 専用 Metal 4 推論エンジン（GitHub）\nhttps://github.com/Liquid4All/lfm3-metal"
+      ],
+      "scheduledAt": null,
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261212-x-zotero-mcp-0-18-1-compromise",
       "title": "X.com 投稿文 - Zotero MCP Server 0.18.1 に悪性コード混入（PyPI）",
       "source": "Radar",
