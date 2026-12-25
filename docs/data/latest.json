@@ -3,6 +3,26 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261225-x-neutrino-2",
+      "title": "X.com 投稿文 - Fermion Research「Neutrino-2」：16GB Mac で 26B 級推論",
+      "source": "Desk",
+      "channel": "X",
+      "status": "未投稿",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "draft": "16GBのMacでも、26B級推論モデルを131K文脈ごと手元で動かせる。\n\nFermion ResearchのNeutrino-2は重み4.8GB。16GB M5 Air（10コアGPU）の同社測定によると、専用ランタイムとKV圧縮compactで131K時6.3GB（通常FP16は9.9GB）、通常生成44.4 tok/s。他機種や第三者実測は未公表。\n\n手元M5で測る。",
+      "preview": {
+        "text": "16GBのMacでも、26B級推論モデルを131K文脈ごと手元で動かせる。\n\nFermion ResearchのNeutrino-2は重み4.8GB。16GB M5 Air（10コアGPU）の同社測定によると、専用ランタイムとKV圧縮compactで131K時6.3GB（通常FP16は9.9GB）、通常生成44.4 tok/s。他機種や第三者実測は未公表。\n\n手元M5で測る。",
+        "url": "https://www.fermionresearch.com/research/neutrino-2/"
+      },
+      "replies": [
+        "1/2 Fermion Research 公式解説（Neutrino-2 ※個人・研究は無料、年商または調達100万ドル以上の商用利用は別途契約）\nhttps://www.fermionresearch.com/research/neutrino-2/",
+        "2/2 Hugging Face（FermionResearch/Neutrino-2）\nhttps://huggingface.co/FermionResearch/Neutrino-2"
+      ],
+      "scheduledAt": null,
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261223-x-liquid-ai-lfm3-dflash2",
       "title": "X.com 投稿文 - Liquid AI「LFM3-DFlash2」：M5 Mac 向け投機的デコード",
       "source": "Desk",
