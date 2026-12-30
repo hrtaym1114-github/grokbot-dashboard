@@ -3,6 +3,26 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20261230-x-unsloth-timeout-local",
+      "title": "X.com 投稿文 - Unsloth：時間制限つきベンチと手元の時間切れ実測",
+      "source": "Desk",
+      "channel": "X",
+      "status": "未投稿",
+      "url": "https://x.com/UnslothAI/status/2137572385423606208",
+      "draft": "手元のローカルLLM評価で時間切れになった問題は、待てば解けるとは限らなかった。\n\nUnslothによると、時間制限つきベンチは生成速度で成功率が変わる。M5 16GBのMac1台、qwen3:4bで自作10問を各1回、140秒制限で解かせると成功5問。時間切れの5問は300秒まで延ばしても正解0。1台・1回の記録。",
+      "preview": {
+        "text": "手元のローカルLLM評価で時間切れになった問題は、待てば解けるとは限らなかった。\n\nUnslothによると、時間制限つきベンチは生成速度で成功率が変わる。M5 16GBのMac1台、qwen3:4bで自作10問を各1回、140秒制限で解かせると成功5問。時間切れの5問は300秒まで延ばしても正解0。1台・1回の記録。",
+        "url": "https://x.com/UnslothAI/status/2137572385423606208"
+      },
+      "replies": [
+        "1/2 Unsloth発表\nhttps://x.com/UnslothAI/status/2137572385423606208",
+        "2/2 Unsloth公式ドキュメント「Benchmarking fairness」（Unslothの再計算では毎秒50トークンで30.6%、制限なしで83.53%。FP8版Qwen4-35B-A3B、Terminal Bench 2.1。手元の10問はTerminal Benchとは別物で、300秒で止めた2問はその先が未確認）\nhttps://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs"
+      ],
+      "scheduledAt": null,
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261225-x-neutrino-2",
       "title": "X.com 投稿文 - Fermion Research「Neutrino-2」：16GB Mac で 26B 級推論",
       "source": "Desk",
