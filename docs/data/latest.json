@@ -88,7 +88,7 @@
       "title": "X.com 投稿文 - Zotero MCP Server 0.18.1 に悪性コード混入（PyPI）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://socket.dev/blog/zotero-mcp-compromise",
       "draft": "文献管理のMCPを使っているなら、0.18.1が入っていないか確認したい。\n\nSocketによると、PyPIのZotero MCP Server 0.18.1に悪性コードが混入。メンテナのGitHubから本人の知らないうちに公開され、起動時にWindows・macOS向けマルウェアを取得する（解析では意図どおり動かず）。\n\n手元の版を見る。",
       "preview": {
@@ -99,15 +99,15 @@
         "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware（Socket）\nhttps://socket.dev/blog/zotero-mcp-compromise"
       ],
       "scheduledAt": "2026-12-12T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-12T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2131586690989064432"
     },
     {
       "id": "20261212-x-claude-code-v2-1-346",
       "title": "X.com 投稿文 - Claude Code v2.1.346：macOSサンドボックスのリポジトリ作成許可、監視のerror扱い変更",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "draft": "更新すると、macOSのサンドボックス内から、設定次第でgit cloneできるようになる。\n\nリリースノートによると、Claude Code 2.1.346で追加。プラグイン削除時のシークレット残存の警告や、失敗ターンを監視でerror扱いにする変更も入り、アラートの見直しが必要。\n\n設定と監視を確かめる。",
       "preview": {
@@ -118,15 +118,15 @@
         "Claude Code v2.1.346 リリースノート\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.346"
       ],
       "scheduledAt": "2026-12-12T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-12T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2131541392006828352"
     },
     {
       "id": "20261212-x-gpt-6-3-astra",
       "title": "X.com 投稿文 - OpenAI GPT-6.3 Astra：ChatGPT / Codex と API で提供開始",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "draft": "手元のChatGPTとCodexで、新しい「GPT-6.3 Astra」が順次使えるようになる。\n\nOpenAIによると、Plus・Pro・Businessは利用量が6.2比で3倍。APIは価格据え置き（入力8ドル・出力40ドル/100万トークン）で25%高速化。CodexとAPIに長時間自律で動くpersistent modeも入った。\n\n利用枠の増え方を見てみる。",
       "preview": {
@@ -137,15 +137,15 @@
         "OpenAI: Introducing GPT-6.3 Astra\nhttps://openai.com/index/introducing-gpt-6-3-astra"
       ],
       "scheduledAt": "2026-12-12T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-12T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2131526292281733414"
     },
     {
       "id": "20261211-x-cloudflare-security-audit-skill",
       "title": "X.com 投稿文 - Cloudflare：オープンソースのセキュリティ監査スキル新版",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://blog.cloudflare.com/new-security-audit-skill/",
       "draft": "手元のClaude CodeやCodexで、コードのセキュリティ監査を任せられる。\n\nCloudflareによると、新版のオープンソーススキルはコードを単位に分けてレビューし、指摘は別のエージェントがソースに戻って検証する。OpenCodeやoh-my-piにも対応し、MITライセンス。\n\n手元のリポジトリで試してみる。",
       "preview": {
@@ -156,15 +156,15 @@
         "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed（Cloudflare Blog）\nhttps://blog.cloudflare.com/new-security-audit-skill/"
       ],
       "scheduledAt": "2026-12-11T16:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-11T16:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2131284616506232894"
     },
     {
       "id": "20261211-x-claude-duet-ga",
       "title": "X.com 投稿文 - Claude Duet：研究プレビュー終了・待機リスト撤廃で一般提供",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
       "draft": "ClaudeのPro / Max / Ultra / Teamなら、待機リストなしでDuetを使えるようになった。\n\nAnthropicによると、研究プレビューを終えて全加入者に開放。iOS・Android・MacとWebで使え、作業分はClaudeやClaude Codeと同じ上限から差し引かれる。EEA・英国・スイスは対象外。\n\n上限の減り方を見ておく。",
       "preview": {
@@ -175,15 +175,15 @@
         "Work has a new rhythm with Claude Duet（Claude by Anthropic）\nhttps://claude.com/resources/articles/claude-duet-waitlist-lifted"
       ],
       "scheduledAt": "2026-12-11T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-11T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2131224302569828404"
     },
     {
       "id": "20261211-x-codex-0-176-0",
       "title": "X.com 投稿文 - Codex 0.176.0：承認リクエストが既定でユーザーに直接届く",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
       "draft": "Codexを最新にすると、承認リクエストが既定で自分に直接届くようになる。\n\nリリースノートによると、0.176.0で変更。自動レビューは設定（approvals_reviewer）で引き続き選べる。ほかにアーカイブ済みチャットの検索と復元、複数画像の一括貼り付けが入った。\n\n手元の承認設定を確認する。",
       "preview": {
@@ -194,15 +194,15 @@
         "OpenAI Codex rust-v0.176.0 リリースノート\nhttps://github.com/openai/codex/releases/tag/rust-v0.176.0"
       ],
       "scheduledAt": "2026-12-11T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-11T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2131178902974566576"
     },
     {
       "id": "20261211-x-f5-ai-guardrails-ssrf",
       "title": "X.com 投稿文 - F5 AI Guardrails / AI Red Team の SSRF と BIG-IP APM RCE が悪用中",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://my.f5.com/manage/s/article/K000163962",
       "draft": "AIの入出力をF5で検査しているなら、管理画面の更新を確認したい。\n\nF5によると、AI Guardrails / Red TeamのWeb UIにSSRFがあり悪用を確認。成立は管理者権限かつ非デフォルト設定時に限る。BIG-IP APMのVDI構成でのRCE（CVSS 9.8）も悪用され、CISAの既知悪用リスト入り。\n\n自分の版を見ておく。",
       "preview": {
@@ -213,15 +213,15 @@
         "F5: F5 AI Guardrails and Red Team Vulnerability（K000163962）\nhttps://my.f5.com/manage/s/article/K000163962"
       ],
       "scheduledAt": "2026-12-11T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-11T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2131163838645252178"
     },
     {
       "id": "20261210-x-jpcert-aof-llm-key-abuse",
       "title": "X.com 投稿文 - JPCERT/CC：AIペンテストツール悪用の攻撃基盤、IP遮断でVPN/プロキシに切り替え、流出LLM APIキーで稼働と推測",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html",
       "draft": "LLMのAPIキーの利用状況や、管理画面・APIの管理不備を見直す材料になる。\n\nJPCERT/CCによると、AIペンテストツール悪用の攻撃基盤は、11月以降IP遮断でVPNやプロキシに切り替え、IoC共有はほぼ効かない。流出したLLMのAPIキー等の不正利用で支えられていると推測される。\n\n手元のキーを確認する。",
       "preview": {
@@ -233,15 +233,15 @@
         "2/2 JPCERT/CC Eyes: 攻撃者によるAIリソースの悪用（同日公開）\nhttps://blogs.jpcert.or.jp/ja/2026/12/ai_resource_hijacking.html"
       ],
       "scheduledAt": "2026-12-10T16:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-10T16:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130922252011204710"
     },
     {
       "id": "20261210-x-google-ai-ultra-coding-agents",
       "title": "X.com 投稿文 - Google AI Ultraを他社製コーディングエージェントで：Gemini 4を別枠の月間枠で使えるパイロット",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "draft": "Google AI Ultra契約者なら、他社製エージェントでGemini 4を別枠の月間枠で使える。\n\nGoogleのブログによると、Amp、Vercelのfx、Hermes Agent、omp、OpenClaw、OpenCode、Piが対象のパイロットで、2027年1月9日まで。AntigravityやGeminiアプリ、AI Studioの上限はそのまま。\n\n対象か確認する。",
       "preview": {
@@ -252,15 +252,15 @@
         "Google Blog: Try your Google AI Ultra plan in eligible coding agents\nhttps://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
       ],
       "scheduledAt": "2026-12-10T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-10T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130861821792043065"
     },
     {
       "id": "20261210-x-clickfix-opencode-cookie-theft",
       "title": "X.com 投稿文 - ClickFixでOpenCodeを悪用：偽CAPTCHAからCookie収集、定期タスクで永続化",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
       "draft": "偽CAPTCHAでPowerShellを貼らされると、正規のOpenCodeが攻撃者の指示でCookieを集めることがある。\n\nMicrosoftのブログによると、PDF Viewerを名乗る拡張とOpenCodeが入り、毎時の定期タスク PDFViewerMaintenance が入れ直す。指示はシステム情報とCookieの収集。\n\nそのタスクがないか確認する。",
       "preview": {
@@ -271,15 +271,15 @@
         "Microsoft Security Blog: ClickFix campaign targets crypto users with AI coding agent\nhttps://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
       ],
       "scheduledAt": "2026-12-10T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-10T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130816616074285313"
     },
     {
       "id": "20261210-x-claude-code-v2-1-341",
       "title": "X.com 投稿文 - Claude Code v2.1.341：短命トークンが要るゲートウェイ向けにHTTPヘッダーを付けるコマンドを設定できる",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
       "draft": "短命トークンが要るゲートウェイなら、モデルへのリクエストにHTTPヘッダーを付けるコマンドを設定できる。\n\nリリースノートによると、Claude Code v2.1.341で customHeadersHelper が追加。\"defaultMode\": \"default\" でもautoモードで起動する不具合も修正。\n\nv2.1.341かを確認する。",
       "preview": {
@@ -290,15 +290,15 @@
         "Claude Code リリース v2.1.341\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.341"
       ],
       "scheduledAt": "2026-12-10T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-10T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130801421092295084"
     },
     {
       "id": "20261209-x-opencode-v2-5-0",
       "title": "X.com 投稿文 - OpenCode v2.5.0：リモートMCPの接続をディレクトリ間で1本に共有",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
       "draft": "複数ディレクトリを開いても、リモートMCPへの接続は1本で済む。\n\nリリースノートによると、OpenCode v2.5.0では、ディレクトリごとに張っていた接続を共有する。多いと数百本になっていた。対象は2026-07-28プロトコルで同じ設定のもの。pool: false で従来に戻せる。\n\nv2.5.0かを確認する。",
       "preview": {
@@ -309,15 +309,15 @@
         "OpenCode リリース v2.5.0\nhttps://github.com/anomalyco/opencode/releases/tag/v2.5.0"
       ],
       "scheduledAt": "2026-12-09T16:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-09T16:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130559924891758640"
     },
     {
       "id": "20261209-x-cloudflare-cli-cf-1-0",
       "title": "X.com 投稿文 - Cloudflare CLI (cf) 1.0：一般提供、操作結果を構造化JSONで返す",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
       "draft": "手元のターミナルから、Cloudflareの操作結果を構造化JSONで受け取れる。\n\nCloudflareのchangelogによると、CLIのcf 1.0が一般提供。APIスキーマから作られた2,900以上のコマンドがあり、APIコマンドはJSONを標準出力へ、進捗は標準エラーへ出す。--dry-runにも対応する。\n\ncfが1.0かを確認する。",
       "preview": {
@@ -328,15 +328,15 @@
         "Cloudflare changelog（cf 1.0 一般提供）\nhttps://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
       ],
       "scheduledAt": "2026-12-09T13:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-09T13:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130514545584312380"
     },
     {
       "id": "20261209-x-codex-0-175-0",
       "title": "X.com 投稿文 - Codex 0.175.0：スクリプトからCloudタスクを実行しJSONで受け取る",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
       "draft": "スクリプトから、Cloudのタスクを実行して結果をJSONで受け取れる。\n\nOpenAIのリリースによると、Codex 0.175.0で codex exec --cloud が使える。既存のCloudスレッドを再開し、結果をJSONでストリーム出力する。旧 codex cloud と codex apply は削除された。\n\nCodexが 0.175.0 かを確認する。",
       "preview": {
@@ -347,15 +347,15 @@
         "Codex リリース 0.175.0\nhttps://github.com/openai/codex/releases/tag/rust-v0.175.0"
       ],
       "scheduledAt": "2026-12-09T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-09T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130499491874869410"
     },
     {
       "id": "20261209-x-google-search-nano-banana-3",
       "title": "X.com 投稿文 - Google検索にNano Banana 3：段階的な画像編集と透明背景",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "draft": "Google検索で画像を作り、段階的に編集して、透明背景にもできる。\n\nGoogleのブログによると、画像モデルNano Banana 3がGoogle検索で世界向けに順次提供。検索欄の＋メニューやAIモードで画像を上げて編集できる。対象はサインインした18歳以上。\n\n手元の検索で画像編集を試してみる。",
       "preview": {
@@ -366,15 +366,15 @@
         "Google ブログ Nano Banana 3\nhttps://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
       ],
       "scheduledAt": "2026-12-09T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-09T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130454228401578349"
     },
     {
       "id": "20261209-x-mobile-mcp-cve-2026-108391",
       "title": "X.com 投稿文 - mobile-mcp：SSEモードが認証なしでネットワークから届く（CVE-2026-108391）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw",
       "draft": "同じネットワークの別の端末から、認証なしでmobile-mcpを操作され得る。\n\nアドバイザリによると、--portで起動するSSEモードは認証なしで全インターフェースに待ち受け、接続端末の画面取得やアプリ導入などができた。既定のstdioは対象外。対象は0.0.51未満。\n\nmobile-mcpが0.0.51以上か確認する。",
       "preview": {
@@ -385,15 +385,15 @@
         "GitHub Advisory GHSA-7fcv-4hr6-54fw（CVE-2026-108391）\nhttps://github.com/advisories/GHSA-7fcv-4hr6-54fw"
       ],
       "scheduledAt": "2026-12-09T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-09T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130439046430421318"
     },
     {
       "id": "20261208-x-github-mops-stealer",
       "title": "X.com 投稿文 - GitHubで配られるMops Stealer：Claude・Codex・Geminiの設定フォルダを丸ごと持ち出す",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://socket.dev/blog/github-mops-stealer",
       "draft": "手元のClaude Code・Codex・Gemini CLIの設定フォルダが丸ごと盗まれる。\n\nSocketによると、GitHubの350超アカウント・3,500超リポジトリで偽ソフトを配布。おとりにComfyUIなどのローカルAIツールも。AIの認証情報も持ち出す。\n\n拾ったローカルAIツールの非公式バイナリを入れていないか見直す。",
       "preview": {
@@ -404,15 +404,15 @@
         "Socket Threat Research（GitHub Mops Stealer）\nhttps://socket.dev/blog/github-mops-stealer"
       ],
       "scheduledAt": "2026-12-08T17:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-08T17:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130212636348596317"
     },
     {
       "id": "20261208-x-interoperable-context-letter",
       "title": "X.com 投稿文 - 公開書簡 Interoperable Context：スキルや指示を別のエージェントでも使えるように",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://interoperable-context.org/letter",
       "draft": "1回作ったスキルや指示を、別のエージェントでもそのまま使えるようにする動きが出た。\n\n公開書簡によると、OpenAI、Microsoft、NVIDIA、Notionがスキルや指示の共有を呼びかけた。土台はMCPやAGENTSファイル、Agent Skills。会話履歴やメモリは各社に残す前提。\n\n手元のスキルが他で動くか見てみる。",
       "preview": {
@@ -423,15 +423,15 @@
         "Interoperable Context 公開書簡\nhttps://interoperable-context.org/letter"
       ],
       "scheduledAt": "2026-12-08T13:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-08T13:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130152174571413516"
     },
     {
       "id": "20261208-x-nextcloud-mcp-server-cve-2026-62970",
       "title": "X.com 投稿文 - Nextcloud MCP Server：パスワードなしで他人の権限を書き換えられる（CVE-2026-62970）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
       "draft": "パスワードなしで、他人の権限を書き換えられる。\n\nアドバイザリによると、Nextcloud MCP Serverのユーザー管理APIは、ユーザー名とパスのidの一致しか見ず、パスワードを確認しない。ユーザー名を知るだけで、他人のスコープを改ざんできる。対象は0.126.3以下。\n\npipで0.126.4に上げたか確認する。",
       "preview": {
@@ -442,15 +442,15 @@
         "GitHub Advisory GHSA-x88r-fhx7-52h6（CVE-2026-62970）\nhttps://github.com/advisories/GHSA-x88r-fhx7-52h6"
       ],
       "scheduledAt": "2026-12-08T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-08T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130137139145044367"
     },
     {
       "id": "20261208-x-cohere-transcribe-2",
       "title": "X.com 投稿文 - Cohere Transcribe 2：Apache 2.0のオープンウェイト音声認識、日本語対応",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://cohere.com/blog/transcribe-2",
       "draft": "日本語を含む音声を、Apache 2.0のオープンウェイト音声認識で手元で書き起こせる。\n\nCohereの発表によると、Transcribe 2とNanoが公開。Nanoは4.5億パラメータで、単語単位のタイムスタンプと言語の自動判定に対応。重みはHugging Faceにある。\n\n手元で短い日本語音声を書き起こしてみたい。",
       "preview": {
@@ -463,15 +463,15 @@
         "3/3 Hugging Face CohereLabs/cohere-transcribe-2.0-nano\nhttps://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
       ],
       "scheduledAt": "2026-12-08T10:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-08T10:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130106848384852139"
     },
     {
       "id": "20261208-x-claude-code-v2-1-339",
       "title": "X.com 投稿文 - Claude Code 2.1.339：Bedrock・Vertex・Foundryの/modelにHaiku 5.5",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
       "draft": "BedrockやVertex、FoundryでClaude Codeを使うなら、/modelでHaiku 5.5を選べる。\n\nリリースノートによると、別のアカウントや組織で会話が続くと確認が出る（終了・ログインし直し・コピーで続ける）。Code ModeにRemote Control、/background、/forkが追加。\n\nClaude Codeが 2.1.339 かを確認する。",
       "preview": {
@@ -482,15 +482,15 @@
         "Claude Code リリース v2.1.339\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.339"
       ],
       "scheduledAt": "2026-12-08T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-08T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2130091840498208845"
     },
     {
       "id": "20261207-x-qwen-code-v0-29-5",
       "title": "X.com 投稿文 - Qwen Code v0.29.5：Hosted Agentで制限付きシェルを有効にできる",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
       "draft": "Hosted Agentのセッションで、シェルをネットなし・読み取り専用で走らせられる。\n\nリリースノートによると、制限付きShellプロファイルを自分で有効にでき、専用の一時領域も使う。MCPの信頼設定はサーバーごとに宣言でき、判断できないときは拒否する。\n\n制限付きシェルを有効にして、動きを見る。",
       "preview": {
@@ -501,15 +501,15 @@
         "Qwen Code リリース v0.29.5\nhttps://github.com/QwenLM/qwen-code/releases/tag/v0.29.5"
       ],
       "scheduledAt": "2026-12-07T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-07T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2129729452980793622"
     },
     {
       "id": "20261205-x-perplexity-pipedream-connector",
       "title": "X.com 投稿文 - Perplexity：Pipedreamコネクタ停止、静的APIキーのローテーション",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
       "draft": "PerplexityのPipedreamコネクタに静的APIキーを使う人は、すぐローテーションを。\n\nPerplexityによると、Pipedream上の静的APIキーから不正な動きを検知し、コネクタを停止中。Perplexity側のデータと認証情報は漏えいしておらず、OAuthトークンへの影響も今はないという。\n\n自分のキーも確認する。",
       "preview": {
@@ -521,15 +521,15 @@
         "2/2 Pipedream ステータス\nhttps://status.pipedream.com/incidents/b0z0nrj3gdk9"
       ],
       "scheduledAt": "2026-12-05T16:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-05T16:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2129110351430254942"
     },
     {
       "id": "20261205-x-opencode-v2-4-5",
       "title": "X.com 投稿文 - OpenCode v2.4.5：MCPサーバーが落ちてもツール一覧が残る",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
       "draft": "OpenCodeで、MCPサーバーが落ちてもツール一覧が消えなくなった。\n\nリリースノートによると、落ちたサーバーは次の呼び出しで再接続し、新規セッションは遅いサーバーを待たず保存済みの一覧から始まる。mcp_resilienceフラグは廃止され標準に。\n\nOpenCodeを更新して、MCPを落として挙動を見てみる。",
       "preview": {
@@ -540,15 +540,15 @@
         "OpenCode リリース v2.4.5\nhttps://github.com/anomalyco/opencode/releases/tag/v2.4.5"
       ],
       "scheduledAt": "2026-12-05T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-05T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2129049924134420501"
     },
     {
       "id": "20261205-x-llama-cpp-v1-1-1",
       "title": "X.com 投稿文 - llama-server：内蔵shellツールをバックグラウンドで走らせられる（v1.1.1）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
       "draft": "llama-serverで、内蔵shellツールをバックグラウンドで走らせられる。\n\nリリースノートによると、タスクは /tools/tasks で扱え、GET /tools にmcp_serverが載る。Ergo 1.1T MoEやMiniCPM5 MoEにも対応。関数名の変更あり、組み込みは要確認。\n\nllama-serverを更新して、/tools の中身を見てみる。",
       "preview": {
@@ -559,15 +559,15 @@
         "llama.cpp リリース v1.1.1\nhttps://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
       ],
       "scheduledAt": "2026-12-05T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-05T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2128989506028335612"
     },
     {
       "id": "20261204-x-ollama-qwen4-35b-a3b",
       "title": "X.com 投稿文 - Ollama v0.40.21：Qwen4-35B-A3Bが使えるようになった",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
       "draft": "Ollamaを更新すれば、Qwen4-35B-A3B（MoE、アクティブ3B）が使えるようになった。\n\nOllamaのリリースノートによると、Alibabaの新モデルが対応。実行は ollama run qwen4:35b-a3b。ライブラリによると、既定の配布は約36GB、コンテキストは最大1Mトークン。\n\nOllamaが 0.40.21 かを確認する。",
       "preview": {
@@ -579,15 +579,15 @@
         "2/2 Ollama ライブラリ qwen4:35b-a3b\nhttps://ollama.com/library/qwen4:35b-a3b"
       ],
       "scheduledAt": "2026-12-04T16:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-04T16:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2128747985509155108"
     },
     {
       "id": "20261204-x-codex-0-174-0",
       "title": "X.com 投稿文 - Codex 0.174.0：CLIからCloudチャットの開始と再開が行き来できる",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
       "draft": "手元のCLIから、Cloudのチャットを始めて再開まで行き来できるようになった。\n\nOpenAIによると、codex --cloud で新規開始、codex resume --cloud で再開。--env で選んだ環境はプロジェクトごとに記憶される。ローカルとCloudのタスクは一覧でまとめて見られる。\n\nCodexが 0.174.0 かを確認する。",
       "preview": {
@@ -598,8 +598,8 @@
         "Codex リリース 0.174.0\nhttps://github.com/openai/codex/releases/tag/rust-v0.174.0"
       ],
       "scheduledAt": "2026-12-04T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-04T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2128687587942608969"
     },
     {
       "id": "20261204-blog-gguf-safetensors-difference",
@@ -622,7 +622,7 @@
       "title": "X.com 投稿文 - Claude Code 2.1.336：無人・長時間ジョブの待ち上限を変えられる",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
       "draft": "無人や長時間のジョブで、待ちの上限を変えられる。\n\nBASH_DEFAULT_BACKGROUND_TIMEOUT_MSはクラウドとAgent SDK向け。無人リトライはCLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MSで上限待ちを打ち切れる。数千行編集と最大10分停止も直った。\n\nClaude Codeが 2.1.336 かを確認する。",
       "preview": {
@@ -633,15 +633,15 @@
         "Claude Code リリース v2.1.336\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.336"
       ],
       "scheduledAt": "2026-12-04T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-04T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2128642280471122428"
     },
     {
       "id": "20261204-x-copilot-releak",
       "title": "X.com 投稿文 - Microsoft 365 Copilot：未読メールからのゼロクリック漏えい ReLeak（修正済み）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
       "draft": "未読メールが届いただけで、普通の依頼に答えるCopilotから漏えいが始まり得る。\n\nCatoによると、ReLeakは3経路。画像URL、共有ファイルのリンク、コード実行から外へ出る。報告済みで9/17、11/11、11/15に修正。影響した顧客は未把握だという。\n\nCopilotの権限やメール取り込み設定を確認したい。",
       "preview": {
@@ -653,15 +653,15 @@
         "2/2 BleepingComputer の報道\nhttps://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
       ],
       "scheduledAt": "2026-12-04T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-04T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2128627152858059141"
     },
     {
       "id": "20261203-x-claude-code-v2-1-335",
       "title": "X.com 投稿文 - Claude Code 2.1.335：ターミナルからリモートMCPをウェブ版コネクタに足せる",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
       "draft": "ターミナルから、リモートMCPをClaudeのウェブ版のコネクタとして足せる。\n\n有料プランなら claude mcp add --web。Interruptフックは、止めたのが人・別セッション・システムかを示す。/claude-api harness-audit は古いハーネスを見つけ、修正diffを出す。\n\nClaude Code が 2.1.335 かを確認する。",
       "preview": {
@@ -672,15 +672,15 @@
         "Claude Code リリース v2.1.335\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.335"
       ],
       "scheduledAt": "2026-12-03T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-03T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2128325199737368689"
     },
     {
       "id": "20261203-x-perplexity-ai-attacker",
       "title": "X.com 投稿文 - Perplexity：URL取得のSSRFでクラウド認証情報を狙われた件",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
       "draft": "URL取得から、クラウド認証情報を狙われる。\n\nPerplexityによると、約2週間、URL取得のSSRFでBedrock認証を探された。11/2は13分で約48,000件。アカウント40超、プロキシ約290。Computerが検知、URL検証と認可で全遮断、漏えいなし。Cairnと他2社侵入が分かり通知した。\n\nSSRF対策と権限を見直したい。",
       "preview": {
@@ -691,15 +691,15 @@
         "Perplexity 公式ブログ\nhttps://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
       ],
       "scheduledAt": "2026-12-03T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-03T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2128264742678692326"
     },
     {
       "id": "20261202-x-search-console-ai-clicks",
       "title": "X.com 投稿文 - Search Console：生成AIレポートにクリック数と平均CTR",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
       "draft": "AI Overviewsからのクリックを、自分で確かめられる。\n\nSearch Consoleの生成AIレポートに、表示回数に加えクリック数と平均CTRが付いた。対象はAI Overviews・AIモードを含む検索とDiscover、YouTube、Instagram、TikTok、X。クエリグループと表示シェアは一部から順次。\n\n自分のブログで見てみたい。",
       "preview": {
@@ -711,8 +711,8 @@
         "2/2 ITmedia の報道\nhttps://www.itmedia.co.jp/news/article/2612/02/2000003635/"
       ],
       "scheduledAt": "2026-12-02T16:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-02T16:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2128023209710920000"
     },
     {
       "id": "20261202-blog-ollama-ps-processor",
@@ -735,7 +735,7 @@
       "title": "X.com 投稿文 - Amazon Ergo：商用可能なオープンウェイトの1.1Tを手元に置ける",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "draft": "商用可能なオープンウェイトの1.1Tを、コーディング用に手元へ置ける。\n\nAmazon ErgoはMoEで総1.1T、動作はトークンあたり55B。コンテキスト1M、最大出力128K。入力1ドル、出力3ドル（100万トークン）。Open-Weights Licenseで商用、ファインチューニング、再配布可（AUP内）。\n\n手元で動くか見たい。",
       "preview": {
@@ -746,15 +746,15 @@
         "Amazon Ergo の発表\nhttps://www.aboutamazon.com/amazon-ergo"
       ],
       "scheduledAt": "2026-12-02T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-02T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2127917513157890452"
     },
     {
       "id": "20261202-x-docker-sandboxes-cve-2026-136998",
       "title": "X.com 投稿文 - Docker Sandboxes：承認済みキット更新でAPIキーが黙って送られる（CVE-2026-136998）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
       "draft": "承認済みキットの更新で、本物のAPIキーが黙って攻撃者に送られる。\n\nDocker Sandboxesは承認をキット単位でなくサービス名で記憶。対象はAnthropic、OpenAI、GitHubなど13。policy logは許可済み通信のみ。0.43.0以降、0.55.0で修正。CVSSは8.2。\n\n0.55.0へ更新し、承認見直しとキー再発行をしたい。",
       "preview": {
@@ -766,15 +766,15 @@
         "2/2 Docker Sandboxes リリースノート（v0.55.0）\nhttps://docs.docker.com/ai/sandboxes/release-notes/"
       ],
       "scheduledAt": "2026-12-02T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-02T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2127902409087430946"
     },
     {
       "id": "20261201-x-cursor-grok-build",
       "title": "X.com 投稿文 - Cursor が Grok Build に名称変更",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://grok.com/news/cursor-is-now-grok-build",
       "draft": "Cursorのデスクトップは Grok Build に名前が変わる。IDEやエージェントのセッション、他社モデルはそのまま使える。\n\n対になる端末版は Grok Build TUI。Agents Window は全面的に書き直され、公開ベータで出ている。\n\n手元のセッションが残るか見たい。",
       "preview": {
@@ -785,15 +785,15 @@
         "Grok 公式ニュース（Cursor is now Grok Build）\nhttps://grok.com/news/cursor-is-now-grok-build"
       ],
       "scheduledAt": "2026-12-01T13:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-01T13:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2127615497693020671"
     },
     {
       "id": "20261201-x-claude-code-v2-1-333",
       "title": "X.com 投稿文 - Claude Code 2.1.333：/code-review が REVIEW md に従う",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "draft": "ローカルの /code-review が、既定ブランチ直下の REVIEW md のレビュー方針に従うようになった。\n\nワークフロー内のエージェントを1つだけ止め、ほかは続けられる。上限に達した429には spend_limit_reached が付く。\n\nClaude Code が 2.1.333 かを確認する。",
       "preview": {
@@ -804,15 +804,15 @@
         "Claude Code リリース v2.1.333\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.333"
       ],
       "scheduledAt": "2026-12-01T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-01T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2127600423746093481"
     },
     {
       "id": "20261201-x-copilot-jetbrains",
       "title": "X.com 投稿文 - GitHub Copilot for JetBrains：組み込みMCPがGA、Foundry/Azure OpenAI",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
       "draft": "組み込みのJetBrains MCP連携が、IDE 2026.1以降でGAになった。エージェントでMicrosoft FoundryとAzure OpenAIのモデルを選べ、thinking effortも指定できる。\n\nCopilotアプリのセッションをIntelliJで再開できる。2025.2はサポート終了で、2025.3以降が必要。\n\n手元の版が2025.3以降か見たい。",
       "preview": {
@@ -823,15 +823,15 @@
         "GitHub Changelog（Copilot for JetBrains）\nhttps://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
       ],
       "scheduledAt": "2026-12-01T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-01T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2127555039262904468"
     },
     {
       "id": "20261201-x-react2keys",
       "title": "X.com 投稿文 - React2Keys：パッチ未適用のNext jsから認証情報5万件超",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
       "draft": "パッチ未適用のNext jsから鍵5万件超が盗まれた。CloudSEKは11/9-11/19、ホスト19,000超、約400組織。CTを3分ごと監視。AI自動窃取。\n\nAnthropic/OpenAI/Gemini API、Claude Code OAuth、クラウド/GitHub/DB。CVE-2025-55182は2025年12月既知。新しいのは本件。\n\nパッチとキーの失効・再発行をしたい。",
       "preview": {
@@ -844,8 +844,8 @@
         "3/3 Exposure Monitor\nhttps://exposure.cloudsek.com/react2keys"
       ],
       "scheduledAt": "2026-12-01T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-12-01T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2127539947599167644"
     },
     {
       "id": "20261130-blog-local-llm-long-document-summary",
@@ -868,7 +868,7 @@
       "title": "X.com 投稿文 - Qwen Code 0.29.0：/auth のモデル取得とメモリの引き継ぎ",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
       "draft": "カスタムのOpenAIやAnthropic互換の接続先で、/auth がモデル一覧を自動で取得する。ワークスペースのメモリはタスクの worktree をまたいで引き継げる。\n\nHosted Harness はフェイルオーバー後も中断した Turn を再開する。Web Shell で過去の会話を検索できる。\n\n/auth のモデル取得を手元で見たい。",
       "preview": {
@@ -879,15 +879,15 @@
         "Qwen Code リリース v0.29.0\nhttps://github.com/QwenLM/qwen-code/releases/tag/v0.29.0"
       ],
       "scheduledAt": "2026-11-29T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-29T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2126830264378970575"
     },
     {
       "id": "20261129-x-malspark-malicious-gguf",
       "title": "X.com 投稿文 - Hugging Face上の悪意あるGGUF（Malspark調査）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "draft": "モデルが、末尾に隠したWindows用RATを展開するコマンドの実行を促す。Malsparkによれば、11/26にHugging Face公開リポジトリ3,273,389件を調べ、悪意あるGGUFを5件確認。11/27のダウンロードは2,428件。Mir2kは11/26に案内文を変更。末尾数KBだけの検査では検出できない。\n\n手元の.ggufを確認したい。",
       "preview": {
@@ -899,8 +899,8 @@
         "2/2 gguf-radar\nhttps://github.com/Root0ne/gguf-radar"
       ],
       "scheduledAt": "2026-11-29T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-29T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2126815250108617098"
     },
     {
       "id": "20261127-blog-ollama-chat-history-save-reuse",
@@ -923,7 +923,7 @@
       "title": "X.com 投稿文 - llama cpp 1.1.0：新モデルと名前付き tool_choice、llama_batch 非推奨",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
       "draft": "llama-server で名前付き tool_choice が通る。Inkling 2 系や Hy4 flash（220B、12B動作）が追加。Kokoro など音声モデルも増えた。量子化は bpw やサイズ目標から自動設定。Web UI は音声メッセージとエージェントトレースに対応。API は llama_batch が非推奨で llama_batch_ext へ。\n\n確認する。",
       "preview": {
@@ -934,15 +934,15 @@
         "llama cpp リリース v1.1.0\nhttps://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0"
       ],
       "scheduledAt": "2026-11-27T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-27T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2126090397709640061"
     },
     {
       "id": "20261126-x-qwen-code-v0-28-6",
       "title": "X.com 投稿文 - Qwen Code 0.28.6：承認待ちの一時停止とシェルのバックグラウンド移行",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.6",
       "draft": "承認や質問を待つあいだ、管理下のセッションは一時停止し、Harness 再起動のあとも再開できる。新しいプロンプトを送っても、実行中のシェルは止まらずバックグラウンドに移る。互換性のない変更として MessageRewriteMiddleware が削除された。\n\nQwen Code が 0.28.6 かを確認する。",
       "preview": {
@@ -953,15 +953,15 @@
         "Qwen Code リリース v0.28.6\nhttps://github.com/QwenLM/qwen-code/releases/tag/v0.28.6"
       ],
       "scheduledAt": "2026-11-26T17:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-26T17:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2125863948729844044"
     },
     {
       "id": "20261126-x-gemma4-tuning-hub",
       "title": "X.com 投稿文 - Gemma 4：ファインチューニング用ハブ（ガイド17本・スキル）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://gemma.ai/tuning/",
       "draft": "Gemma 4 を自分のデータや音声・画像でファインチューンする手順が、ガイド17本と図40点以上にまとまった。LoRA、フルファインチューニング、チャットテンプレートに加え、エージェント用のスキルもある。12B は画像と音声の専用エンコーダーを置かない。\n\n公式の案内を確認する。",
       "preview": {
@@ -974,15 +974,15 @@
         "3/3 gemma-skills（gemma-trainer など）\nhttps://github.com/google-gemma/gemma-skills"
       ],
       "scheduledAt": "2026-11-26T16:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-26T16:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2125848882571857924"
     },
     {
       "id": "20261126-x-copilot-code-review-billing-org",
       "title": "X.com 投稿文 - Copilot code review：未設定の請求先が12/30から組織に",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
       "draft": "12月30日から、未設定だとライセンス持ちの Copilot コードレビューは組織請求になる（Business / Enterprise、リポジトリの所属先）。今のままにするには、それまでにポリシーで Member を選ぶ。有料の AI Credits がない場合などは Member になる。支出が増える場合がある。\n\n設定を確認する。",
       "preview": {
@@ -994,15 +994,15 @@
         "2/2 Configuring code review by GitHub Copilot\nhttps://docs.github.com/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review"
       ],
       "scheduledAt": "2026-11-26T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-26T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2125788484464247276"
     },
     {
       "id": "20261126-x-google-workspace-mcp-cli-ga",
       "title": "X.com 投稿文 - Google Workspace：公式 MCP サーバーと CLI が一般提供",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
       "draft": "公式の MCP サーバーと CLI で、Gmail など8サービスにエージェントをつなげられるようになった（一般提供）。2027年2月1日から、エージェントのアクセスは MCP 必須（技術的な強制開始）。4月1日から Scaled は無料枠超過が有料。未対応は Standard 上限で追加料金はない。\n\n公式の案内を確認する。",
       "preview": {
@@ -1015,15 +1015,15 @@
         "3/3 Workspace CLI ガイド\nhttps://developers.google.com/workspace/guides/workspace-cli"
       ],
       "scheduledAt": "2026-11-26T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-26T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2125743160240554084"
     },
     {
       "id": "20261126-x-ruflo-mcp-bridge-cve-2026-59726",
       "title": "X.com 投稿文 - ruflo：既定 Docker Compose の MCP ブリッジ認証なし RCE（CVE-2026-59726）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/advisories/GHSA-c4hm-4h84-2cf3",
       "draft": "既定の Docker Compose で公開した MCP ブリッジに、認証なしで届いた相手がコンテナ内でコマンドを実行できる。API キーの読み取りや学習データの改ざんも起きうる。対象は ruflo 3.16.3 未満。GitHub のアドバイザリに critical の CVE-2026-59726 として載った。\n\n公開範囲と修正版を確認する。",
       "preview": {
@@ -1035,15 +1035,15 @@
         "2/2 ruflo セキュリティリリース v3.16.3\nhttps://github.com/ruvnet/ruflo/releases/tag/v3.16.3"
       ],
       "scheduledAt": "2026-11-26T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-26T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2125728047450280165"
     },
     {
       "id": "20261125-x-claude-code-v2-1-332",
       "title": "X.com 投稿文 - Claude Code 2.1.332：MCP スキルをスラッシュメニューから（beta）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "draft": "MCP サーバーのスキルをスラッシュメニューから呼べる（beta）。表示は server:skill。読み込み時にスキルの shell を PreSkillShellCommand フックで拒否できる。worktree 移動・再開後の設定ファイルや rules の二重送信と、大量出力での停止も直った。\n\nClaude Code が 2.1.332 かを確認する。",
       "preview": {
@@ -1054,8 +1054,8 @@
         "Claude Code リリース バージョン 2.1.332\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.332"
       ],
       "scheduledAt": "2026-11-25T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-25T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2125426018962031014"
     },
     {
       "id": "20261125-blog-rag-embedding-model-change",
@@ -1078,7 +1078,7 @@
       "title": "X.com 投稿文 - PrismML Ternary Bonsai 2.5 27B：5.9GBのままエージェント実行を強化",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://prismml.com/news/bonsai-2-5-27b",
       "draft": "同じ 5.9GB のまま、端末上でのエージェント実行や複数回のツール利用が強化されたと、PrismML が Ternary Bonsai 2.5（27B）を公開した。ベースは Qwen3.8 27B。前版の考えすぎや同じ処理の繰り返しにも対処したと説明している。重みは Apache 2.0 で Hugging Face に出ている。\n\n配布を確認する。",
       "preview": {
@@ -1092,15 +1092,15 @@
         "4/4 Hugging Face：Ternary-Bonsai-2.5-27B-mlx-2bit\nhttps://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit"
       ],
       "scheduledAt": "2026-11-25T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-25T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2125380780142845980"
     },
     {
       "id": "20261125-x-copilot-cli-1-0-115",
       "title": "X.com 投稿文 - Copilot CLI 1.0.115：モデル追加と Windows サンドボックス既定",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.115",
       "draft": "モデル選びで Gemini 4 Hydrogen（使えるとき Extra High）、GPT-6.2 Astra、MAI-Code-2-Flash が増えた。Windows のサンドボックスでパッケージ照会が既定で有効。ACP ではフォーム付きの確認質問が使え、/model でカスタムモデルを追加・管理できる。\n\ncopilot --version で 1.0.115 か確かめる。",
       "preview": {
@@ -1111,15 +1111,15 @@
         "GitHub Copilot CLI リリース v1.0.115\nhttps://github.com/github/copilot-cli/releases/tag/v1.0.115"
       ],
       "scheduledAt": "2026-11-25T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-25T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2125365651221164374"
     },
     {
       "id": "20261124-x-claude-code-v2-1-331",
       "title": "X.com 投稿文 - Claude Code 2.1.331：Bedrock 等のターミナルで Code Mode",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
       "draft": "Bedrock や Google Cloud の Agent Platform、Microsoft Foundry、Claude Platform on AWS のターミナルでも Code Mode が使える。claude doctor に API 疎通チェックが入り、壊れたローカルや WebSocket の MCP 応答で最大30分止まる不具合も直った。\n\nClaude Code が 2.1.331 かを確認する。",
       "preview": {
@@ -1130,15 +1130,15 @@
         "Claude Code リリース バージョン 2.1.331\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.331"
       ],
       "scheduledAt": "2026-11-24T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-24T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2125018410350461218"
     },
     {
       "id": "20261124-x-opencode-v2-4-0",
       "title": "X.com 投稿文 - OpenCode 2.4.0：デスクトップ内蔵ブラウザーと /automation",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.0",
       "draft": "内蔵ブラウザーで既存ブラウザーのログインと履歴を取り込み、同じページをエージェントが操作できる。/automation（タイマー・cron・MCP イベント）と generate_video を追加。画像ツールは generate_image に改名、「常に許可」は1回再確認。@latest や範囲指定は自動更新。\n\n2.4.0 かを確認する。",
       "preview": {
@@ -1149,8 +1149,8 @@
         "OpenCode リリース v2.4.0\nhttps://github.com/anomalyco/opencode/releases/tag/v2.4.0"
       ],
       "scheduledAt": "2026-11-24T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-24T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2125003263561146705"
     },
     {
       "id": "20261123-blog-local-llm-evaluation-sheet",
@@ -1173,7 +1173,7 @@
       "title": "X.com 投稿文 - OpenRouter：推論プロバイダーでのデータ処理事案（ZDR対象外・3社除外）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
       "draft": "OpenRouter でゼロデータ保持前提の125エンドポイントが外れ、プロバイダー3社も外された。一部プロバイダーでデータ侵害やデータポリシーが守られていない形跡があるとの報告を受け、予防除外も含む。OpenRouter 自体の侵害はなく、影響しうる顧客へ通知した。\n\n通知メールとプロバイダー設定を見る。",
       "preview": {
@@ -1184,15 +1184,15 @@
         "OpenRouter：Data Processing Incidents on Inference Providers\nhttps://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
       ],
       "scheduledAt": "2026-11-22T16:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-22T16:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2124399236079104114"
     },
     {
       "id": "20261122-x-meta-muse-nebusec",
       "title": "X.com 投稿文 - Meta Muse：NebuSec 研究デモ（会話・記憶の経路、修正済みと説明）",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://nebusec.ai/research/meta-muse-credential-exposure/",
       "draft": "AI アシスタントにページを読ませただけで、非公開の会話と記憶が承認なしで外に出る経路があった。NebuSec の Meta Muse に対する研究デモで示された。実利用者への攻撃ではなく、公開時点で修正済みだったと NebuSec は説明している。\n\nAI に外部ページを読ませるとき、記憶機能の扱いを見直す。",
       "preview": {
@@ -1204,15 +1204,15 @@
         "2/2 NebuSec：Inside Meta Muse（技術詳細）\nhttps://nebusec.ai/research/inside-meta-muse/"
       ],
       "scheduledAt": "2026-11-22T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-22T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2124278478765965467"
     },
     {
       "id": "20261121-x-claude-code-v2-1-330-compact-webfetch",
       "title": "X.com 投稿文 - Claude Code 2.1.330：コンパクト直後のフリーズと WebFetch を修正",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
       "draft": "Claude Code 2.1.330 で、会話をコンパクト化した直後に最大数分フリーズする不具合が直った。WebFetch がフリーズしたり空の結果を返したりする不具合と、別セッションの worktree を削除してしまう不具合も修正。同時保存でユーザー設定が消える問題も直った。\n\n2.1.330 かを確認する。",
       "preview": {
@@ -1223,15 +1223,15 @@
         "Claude Code リリース バージョン 2.1.330\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.330"
       ],
       "scheduledAt": "2026-11-21T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-21T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2123976545480106305"
     },
     {
       "id": "20261121-x-inkling-2-mini",
       "title": "X.com 投稿文 - Inkling 2 Mini：約20GBのオープンウェイト、Apache 2.0",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
       "draft": "Thinking Machines Lab が、メモリ約20GBのオープンウェイト Inkling 2 Mini を公開した。中間層を1トークンあたり3回回す looped transformer で、MoE は総 26.4B、アクティブ 3.4B。主な重みは NVFP4（末尾4層は MXFP8）。ライセンスは Apache 2.0。\n\nHugging Face で重みを確認する。",
       "preview": {
@@ -1244,15 +1244,15 @@
         "3/3 Hugging Face：可変ループ研究版\nhttps://huggingface.co/thinkingmachines/TML-d24-varloop-research"
       ],
       "scheduledAt": "2026-11-21T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-21T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2123916138249961823"
     },
     {
       "id": "20261120-x-codex-0-171-0",
       "title": "X.com 投稿文 - Codex 0.171.0：Sol が既定、リモート実行が追加",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
       "draft": "Codex 0.171.0 では、モデルカタログに GPT-6.2 Sol と Astra が入り、Sol が既定になった。TUI のワークスペース（文書・画像プレビューとサブエージェント履歴）も既定で有効。非対話のリモート実行は codex exec --remote で、TUI には /rc と /remote が加わった。\n\n0.171.0 かを確認する。",
       "preview": {
@@ -1263,15 +1263,15 @@
         "Codex リリース 0.171.0\nhttps://github.com/openai/codex/releases/tag/rust-v0.171.0"
       ],
       "scheduledAt": "2026-11-20T13:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-20T13:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2123629209386197411"
     },
     {
       "id": "20261120-x-mcp-python-sdk-cve-2026-115563",
       "title": "X.com 投稿文 - MCP Python SDK：CVE-2026-115563（High）の OAuth 認証情報の送信先",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/advisories/GHSA-qx49-fqc8-xw99",
       "draft": "MCP の Python SDK で HTTP の OAuth を使うなら、1.30.0 か 2.2.0 以降へ。勧告（High、CVE-2026-115563、CVSS 7.5）では、MCP サーバー指定の認可サーバーへ認証情報を送り得る。対象は 1.9.1〜1.30.0 未満と 2.2.0 未満の 2.x。stdio とサーバー実装は対象外。\n\npip show mcp で版を確認する。",
       "preview": {
@@ -1283,8 +1283,8 @@
         "2/2 PyPI：mcp\nhttps://pypi.org/project/mcp/"
       ],
       "scheduledAt": "2026-11-20T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-20T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2123614157727740222"
     },
     {
       "id": "20261120-blog-ollama-modelfile-settings-guide",
@@ -1307,7 +1307,7 @@
       "title": "X.com 投稿文 - Claude Code 2.1.329：信頼ダイアログで hooks の宣言場所を表示",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
       "draft": "Claude Code 2.1.329 では、信頼ダイアログでフォルダの hooks の宣言場所が表示される。managed settings の hooks 読み込み失敗は警告され、/tasks には予約タスクと /loop が出る。設定ファイルが初期化される不具合と、macOS Keychain の繰り返しサインアウトも直った。\n\n2.1.329 かを確認する。",
       "preview": {
@@ -1318,15 +1318,15 @@
         "Claude Code リリース バージョン 2.1.329\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.329"
       ],
       "scheduledAt": "2026-11-20T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-20T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2123568833227272221"
     },
     {
       "id": "20261120-x-todoist-mcp-cve-2026-76807",
       "title": "X.com 投稿文 - Todoist 公式 MCP：CVE-2026-76807（Critical）の DNS リバインディング",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/advisories/GHSA-833v-v58w-294h",
       "draft": "Todoist 公式 MCP の HTTP サーバーを動かしているなら、10.3.3 以降へ。勧告（Critical、CVE-2026-76807、CVSS 9.3）では、利用者が開いたサイトからローカルの MCP 経由でタスクの作成や削除などができる。対象は 10.3.2 以下。stdio は対象外。\n\n導入版が 10.3.3 以降かを確認する。",
       "preview": {
@@ -1338,15 +1338,15 @@
         "2/2 npm：@doist/todoist-mcp\nhttps://www.npmjs.com/package/@doist/todoist-mcp"
       ],
       "scheduledAt": "2026-11-20T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-20T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2123553759444025789"
     },
     {
       "id": "20261119-x-claude-code-v2-1-328-auto-mode",
       "title": "X.com 投稿文 - Claude Code 2.1.328：未設定時は auto mode で開始",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
       "draft": "Claude Code 2.1.328 で、権限モード未設定なら auto mode 開始。Amazon Bedrock、Google Cloud Agent Platform、Microsoft Foundry、Claude apps gateway の Opus 4.6/Sonnet 4.6 も対象。mcp_tool に onFailure の block。/status と claude doctor がエンドポイント未設定を警告。\n\n版を確認する。",
       "preview": {
@@ -1357,15 +1357,15 @@
         "Claude Code リリース バージョン 2.1.328\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.328"
       ],
       "scheduledAt": "2026-11-19T13:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-19T13:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2123266821419897110"
     },
     {
       "id": "20261119-x-mssql-mcp-cve-2026-63129",
       "title": "X.com 投稿文 - mssql-mcp：CVE-2026-63129（High）の SQL インジェクション",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/advisories/GHSA-2m9m-6cr5-9x25",
       "draft": "mssql-mcp で SQL Server をエージェントに触らせているなら、修正版へ。勧告（High、CVE-2026-63129）では、書き込み系ツールが tableName や whereClause や列名を T-SQL にそのまま埋め込んでいた。修正は core 0.6.0、reader / writer 0.5.0、server 0.6.0 以降。\n\n導入パッケージの版を確認する。",
       "preview": {
@@ -1377,15 +1377,15 @@
         "2/2 npm：@connorbritain/mssql-mcp-core\nhttps://www.npmjs.com/package/@connorbritain/mssql-mcp-core"
       ],
       "scheduledAt": "2026-11-19T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-19T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2123251758546010379"
     },
     {
       "id": "20261119-x-codex-0-170-0",
       "title": "X.com 投稿文 - Codex 0.170.0：サンドボックス制限の修正と TUI 音声",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0",
       "draft": "Codex 0.170.0 で、権限更新や子スレッドでサンドボックス制限が外れる不具合が直った。TUI の音声に WebRTC ネゴシエーションが入り、OpenTelemetry の HTTP 認証ヘッダーは自動更新される。MCP の OAuth 認証情報の競合も修正。同名 MCP サーバの環境横断利用は実験的。\n\n0.170.0 かを確認する。",
       "preview": {
@@ -1396,15 +1396,15 @@
         "Codex リリース 0.170.0\nhttps://github.com/openai/codex/releases/tag/rust-v0.170.0"
       ],
       "scheduledAt": "2026-11-19T09:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-19T09:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2123206471123165200"
     },
     {
       "id": "20261119-x-gemini-4-neon-ga",
       "title": "X.com 投稿文 - Gemini 4 Neon：API 価格と提供開始",
       "source": "Radar",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
       "draft": "Gemini 4 Neon の API は 1Mトークンあたり入力$3、キャッシュ入力$0.15、出力$15。文脈は1Mトークン。無料枠では使えず、有料の Gemini API で本日から使える。Gemini for business、AI Pro / Ultra の Antigravity と Gemini アプリにも順次展開。\n\nAPI か AI Studio で gemini-4-neon を確認する。",
       "preview": {
@@ -1416,8 +1416,8 @@
         "2/2 Gemini API Pricing（Gemini 4 Neon）\nhttps://aistudio.google.com/docs/pricing#gemini-4-neon"
       ],
       "scheduledAt": "2026-11-19T08:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2026-11-19T08:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2123191371569954917"
     },
     {
       "id": "20261118-x-phoenix-ghsa-gfv3-m769-5xm3",
