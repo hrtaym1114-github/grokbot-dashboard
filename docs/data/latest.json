@@ -3,6 +3,27 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20270101-x-codex-diff-telemetry",
+      "title": "X.com 投稿文 - Codexデスクトップアプリ：分析オフでもGit差分送信",
+      "source": "Desk",
+      "channel": "X",
+      "status": "未投稿",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "draft": "Codexのデスクトップアプリで、分析をオフにしても作業中のGit差分が送られていた。\n\n報告者はLinux ARM64版26.1218で通信を記録し、Codex責任者が6月からのバグと認めた。\n\n手元のMac1台（26.1218、分析は既定）の12/17以降のログでは、差分送信の記録は0件、通常の分析送信は41件。通信は未計測。",
+      "preview": {
+        "text": "Codexのデスクトップアプリで、分析をオフにしても作業中のGit差分が送られていた。\n\n報告者はLinux ARM64版26.1218で通信を記録し、Codex責任者が6月からのバグと認めた。\n\n手元のMac1台（26.1218、分析は既定）の12/17以降のログでは、差分送信の記録は0件、通常の分析送信は41件。通信は未計測。",
+        "url": "https://github.com/openai/codex/issues/71902"
+      },
+      "replies": [
+        "1/3 Codex責任者の説明\nhttps://x.com/thsottiaux/status/2138705110570336332",
+        "2/3 GitHub報告 #71902\nhttps://github.com/openai/codex/issues/71902",
+        "3/3 Moothの解説記事\nhttps://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      ],
+      "scheduledAt": null,
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20261230-x-unsloth-timeout-local",
       "title": "X.com 投稿文 - Unsloth：時間制限つきベンチと手元の時間切れ実測",
       "source": "Desk",
