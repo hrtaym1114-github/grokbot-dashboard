@@ -67,7 +67,7 @@
       "title": "X.com 投稿文 - Fermion Research「Neutrino-2」：16GB Mac で 26B 級推論",
       "source": "Desk",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://www.fermionresearch.com/research/neutrino-2/",
       "draft": "16GBのMacでも、26B級推論モデルを131K文脈ごと手元で動かせる。\n\nFermion ResearchのNeutrino-2は重み4.8GB。16GB M5 Air（10コアGPU）の同社測定によると、専用ランタイムとKV圧縮compactで131K時6.3GB（通常FP16は9.9GB）、通常生成44.4 tok/s。他機種や第三者実測は未公表。\n\n手元M5で測る。",
       "preview": {
@@ -79,8 +79,8 @@
         "2/2 Hugging Face（FermionResearch/Neutrino-2）\nhttps://huggingface.co/FermionResearch/Neutrino-2"
       ],
       "scheduledAt": "2027-01-01T14:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2027-01-01T14:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2138864557292749161"
     },
     {
       "id": "20261223-x-liquid-ai-lfm3-dflash2",
