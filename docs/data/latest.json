@@ -7,7 +7,7 @@
       "title": "X.com 投稿文 - brainmaxxing：空白入りフォルダで起動時hookが黙って失敗（Zenn無料本の紹介）",
       "source": "Desk",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://zenn.dev/amu_lab/books/brainmaxxing-guide",
       "draft": "Claude Codeに訂正を覚えさせるOSS、brainmaxxingは、空白入りのフォルダ（My Projectsなど）に置くと起動時の処理が黙って失敗した。\n\nMac1台・Claude Code 2.1.358で試すと終了コード127。会話は普通に続くので、記憶が渡っていないことに気づきにくい。引用符を足して直った。\n\n他OSは未検証。",
       "preview": {
@@ -18,8 +18,8 @@
         "Zenn無料本「brainmaxxing 完全ガイド — Claude Code に同じ訂正を二度しないための導入と運用」（全18章）\nhttps://zenn.dev/amu_lab/books/brainmaxxing-guide"
       ],
       "scheduledAt": "2027-01-01T10:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2027-01-01T10:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2138804245646413968"
     },
     {
       "id": "20270101-x-codex-diff-telemetry",
@@ -87,7 +87,7 @@
       "title": "X.com 投稿文 - Liquid AI「LFM3-DFlash2」：M5 Mac 向け投機的デコード",
       "source": "Desk",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://x.com/liquidai/status/2135087251596202401",
       "draft": "M5世代のMacなら、1.7B軽量モデルを専用エンジンで3.4倍に速められる。\n\nLiquid AIのSpecForge（2,320問・4bit・バッチ1）によると、先読み検証モデルLFM3-DFlash2でM5 Maxは秒間1,353トークン（通常400比）。専用Metal 4エンジン前提で無印M5は未測定。\n\n手元のM5で実測する。",
       "preview": {
@@ -99,8 +99,8 @@
         "2/2 Liquid AI 専用 Metal 4 推論エンジン（GitHub）\nhttps://github.com/Liquid4All/lfm3-metal"
       ],
       "scheduledAt": "2027-01-01T10:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2027-01-01T10:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2138804240923627659"
     },
     {
       "id": "20261212-x-zotero-mcp-0-18-1-compromise",
