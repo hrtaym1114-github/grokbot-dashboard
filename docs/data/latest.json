@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20270101-x-brainmaxxing-space-path",
+      "title": "X.com 投稿文 - brainmaxxing：空白入りフォルダで起動時hookが黙って失敗（Zenn無料本の紹介）",
+      "source": "Desk",
+      "channel": "X",
+      "status": "未投稿",
+      "url": "https://zenn.dev/amu_lab/books/brainmaxxing-guide",
+      "draft": "Claude Codeに訂正を覚えさせるOSS、brainmaxxingは、空白入りのフォルダ（My Projectsなど）に置くと起動時の処理が黙って失敗した。\n\nMac1台・Claude Code 2.1.358で試すと終了コード127。会話は普通に続くので、記憶が渡っていないことに気づきにくい。引用符を足して直った。\n\n他OSは未検証。",
+      "preview": {
+        "text": "Claude Codeに訂正を覚えさせるOSS、brainmaxxingは、空白入りのフォルダ（My Projectsなど）に置くと起動時の処理が黙って失敗した。\n\nMac1台・Claude Code 2.1.358で試すと終了コード127。会話は普通に続くので、記憶が渡っていないことに気づきにくい。引用符を足して直った。\n\n他OSは未検証。",
+        "url": "https://zenn.dev/amu_lab/books/brainmaxxing-guide"
+      },
+      "replies": [
+        "Zenn無料本「brainmaxxing 完全ガイド — Claude Code に同じ訂正を二度しないための導入と運用」（全18章）\nhttps://zenn.dev/amu_lab/books/brainmaxxing-guide"
+      ],
+      "scheduledAt": null,
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20270101-x-codex-diff-telemetry",
       "title": "X.com 投稿文 - Codexデスクトップアプリ：分析オフでもGit差分送信",
       "source": "Desk",
