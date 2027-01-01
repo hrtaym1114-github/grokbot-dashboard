@@ -3,6 +3,25 @@
   "bookmarks": "skipped",
   "cards": [
     {
+      "id": "20270102-x-qwen-code-v0-36-0",
+      "title": "X.com 投稿文 - Qwen Code v0.36.0：読み取りコマンドでも承認が必要な場面が増加",
+      "source": "Desk",
+      "channel": "X",
+      "status": "未投稿",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+      "draft": "読むだけのシェルコマンドを自動で通しているなら、Qwen Codeの今回の更新で承認を求められる場面が増える。\n\nv0.36.0のリリースノートによると、知らないオプション付きや、作業フォルダ外のパスを読むコマンドは承認が必要になった。\n\n更新後、自動実行が止まる箇所がないか見る。",
+      "preview": {
+        "text": "読むだけのシェルコマンドを自動で通しているなら、Qwen Codeの今回の更新で承認を求められる場面が増える。\n\nv0.36.0のリリースノートによると、知らないオプション付きや、作業フォルダ外のパスを読むコマンドは承認が必要になった。\n\n更新後、自動実行が止まる箇所がないか見る。",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
+      },
+      "replies": [
+        "Qwen Code v0.36.0 リリースノート\nhttps://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
+      ],
+      "scheduledAt": null,
+      "postedAt": null,
+      "tweet": null
+    },
+    {
       "id": "20270101-x-brainmaxxing-space-path",
       "title": "X.com 投稿文 - brainmaxxing：空白入りフォルダで起動時hookが黙って失敗（Zenn無料本の紹介）",
       "source": "Desk",
