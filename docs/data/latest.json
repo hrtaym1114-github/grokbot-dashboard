@@ -7,7 +7,7 @@
       "title": "X.com 投稿文 - Qwen Code v0.36.0：読み取りコマンドでも承認が必要な場面が増加",
       "source": "Desk",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
       "draft": "読むだけのシェルコマンドを自動で通しているなら、Qwen Codeの今回の更新で承認を求められる場面が増える。\n\nv0.36.0のリリースノートによると、知らないオプション付きや、作業フォルダ外のパスを読むコマンドは承認が必要になった。\n\n更新後、自動実行が止まる箇所がないか見る。",
       "preview": {
@@ -18,8 +18,8 @@
         "Qwen Code v0.36.0 リリースノート\nhttps://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
       ],
       "scheduledAt": "2027-01-02T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2027-01-02T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2139196752561598911"
     },
     {
       "id": "20270101-x-brainmaxxing-space-path",
@@ -45,7 +45,7 @@
       "title": "X.com 投稿文 - Codexデスクトップアプリ：分析オフでもGit差分送信",
       "source": "Desk",
       "channel": "X",
-      "status": "承認",
+      "status": "投稿済み",
       "url": "https://github.com/openai/codex/issues/71902",
       "draft": "Codexのデスクトップアプリで、分析をオフにしても作業中のGit差分（変更内容）が送られていた。\n\n報告者はLinux ARM64版26.1218で通信を記録し、Codex責任者が6月からのバグと認めた。\n\n手元のMac1台（26.1218、分析は既定）の12/17以降のログでは、差分送信0件、通常の分析送信41件。通信は未計測。",
       "preview": {
@@ -58,8 +58,8 @@
         "3/3 Moothの解説記事\nhttps://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
       ],
       "scheduledAt": "2027-01-02T12:07+09:00",
-      "postedAt": null,
-      "tweet": null
+      "postedAt": "2027-01-02T12:07+09:00",
+      "tweet": "https://x.com/Amu_Lab__/status/2139196746219806854"
     },
     {
       "id": "20261230-x-unsloth-timeout-local",
